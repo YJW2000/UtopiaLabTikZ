@@ -4,7 +4,9 @@
 
 ## 生物实验器材与细胞模型
 
-[生物图鉴 PDF](examples/biology-atlas.pdf)收录显微观察器材、计数板与测微尺、动植物细胞、细胞器、高考装置图及其 TikZ 调用名。可用 `python tools/catalog.py --subject biology` 浏览，或用 `python tools/catalog.py 质壁分离 --subject biology --json` 取得参数与标注锚点。[可编辑图鉴源码](examples/biology-atlas.tex) · [卷别、题号和图源](sources/biology-figures.json)
+[生物图鉴 PDF](examples/biology-atlas.pdf) 收录显微观察器材、细胞结构、有丝分裂和减数分裂各时期、配套实验装置。第 9–10 页是减数分裂八个时期，第 11 页是动物有丝分裂，第 12–15 页对应原题。每个图元附调用名。[可编辑图鉴源码](examples/biology-atlas.tex)
+
+按地区查卷可运行 `python tools/catalog.py --papers 西藏`。按题图检索可运行 `python tools/catalog.py --figures 密云 --json`，查看原卷页码或网页图、子图、裁框、着丝粒计数及标注位置。练习命题可用 `python tools/catalog.py --subject biology` 找到教学模型和参数。[分省真题与模拟卷](sources/biology-paper-selection.json) · [题图核对记录](sources/biology-figures.json)
 
 ```latex
 \\begin{tikzpicture}
@@ -133,6 +135,6 @@ python tools/compare.py original.png rendered.png review.json measurements
 
 滴定管对照附有裁图、TikZ 源码、区域坐标、叠图与差分图；可用已安装的 Chromium 或 Chrome 重新生成原始 SVG 的参考栅格。[公有领域滴定管基准与署名](benchmarks/burette/SOURCE.md)
 
-本版含 208 种图元，其中 68 项可用于生物，149 项可用于化学，跨学科器材共用同一图元。生物图源另核对了 2013–2024 年间的 7 套高考试卷。图库另有 103 套电表量程与分度、10 种化学组合模板。分液漏斗可用 `/utopia lab/funnel shape` 在 `pear`、`conical`、`spherical` 三种外形间切换，液面、分层与活塞继续按同一组参数控制。103 套电表预设中，8 套在考试题图中逐格核对，4 套有厂家量程与格数依据，74 套有量程依据且分格为示例，17 套为教学变体。
+本版含 222 种图元，其中 82 项可用于生物，149 项可用于化学，跨学科器材共用同一图元。生物选卷含 38 套真题和 36 套模拟卷，两类分别覆盖大陆 31 个省级地区，共卷只计一次。33 条题图记录中，26 条对应可编辑的原题变体，6 条对应保留的显微照片，另 1 条作为结构绘图参考。一条记录可含多个子图。图库另有 103 套电表量程与分度、10 种化学组合模板。分液漏斗可用 `/utopia lab/funnel shape` 在 `pear`、`conical`、`spherical` 三种外形间切换，液面、分层与活塞继续按同一组参数控制。103 套电表预设中，8 套在考试题图中逐格核对，4 套有厂家量程与格数依据，74 套有量程依据且分格为示例，17 套为教学变体。
 
 本项目的原创代码和图元采用 [MIT 许可](LICENSE)。引用试卷及外部资料的权利归相应权利人。

@@ -1,7 +1,10 @@
 \documentclass[UTF8,a4paper,10pt]{ctexart}
 \usepackage[margin=18mm,top=21mm,bottom=19mm]{geometry}
 \usepackage{utopialabtikz,graphicx,adjustbox,fancyhdr,fontspec}
-\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{}
+\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{
+  \IfFileExists{SourceHanSerifSC-Regular.otf}{
+    \IfFileExists{SourceHanSerifSC-Bold.otf}{\setCJKmainfont{SourceHanSerifSC-Regular.otf}[BoldFont=SourceHanSerifSC-Bold.otf]}
+      {\setCJKmainfont{SourceHanSerifSC-Regular.otf}[AutoFakeBold=2]}}{}}
 \definecolor{clay}{HTML}{8C4834}\definecolor{muted}{HTML}{63574F}
 \definecolor{paper}{HTML}{FDFAF5}\pagecolor{paper}
 \pagestyle{fancy}\fancyhf{}\lhead{\small 高中生物实验与细胞结构}\rhead{\small UtopiaLabTikZ}\cfoot{\thepage}
@@ -14,6 +17,9 @@
 \newcommand{\plate}[4]{\begin{minipage}[t]{.485\linewidth}\centering
   \parbox[c][40mm][c]{\linewidth}{\centering\adjustbox{max width=.96\linewidth,max totalheight=39mm}{\begin{tikzpicture}[scale=1.45,transform shape]#4\end{tikzpicture}}}\par
   {\bfseries #1}\par{\footnotesize\ttfamily #2}\par{\small\color{muted}#3}\end{minipage}}
+\newcommand{\wideplate}[4]{\begin{minipage}{\linewidth}\centering
+  \parbox[c][39mm][c]{\linewidth}{\centering\adjustbox{max width=.94\linewidth,max totalheight=38mm}{\begin{tikzpicture}[scale=1.65,transform shape]#4\end{tikzpicture}}}\par
+  {\bfseries #1}\quad{\footnotesize\ttfamily #2}\par{\small\color{muted}#3}\end{minipage}}
 \begin{document}
 \topic{高考题中的生物图}{每幅线稿可在题干、选项或解析中单独调用。卷别和题号对应公开试题中的具体图形。}
 \plate{渗透作用装置}{funnel-osmometer}{2013 江苏第 27 题。漏斗口覆膜，内外液面分别接到高度差的两端。}{\pic[/utopia lab/bath level=.625,/utopia lab/osmotic head=.605] (device) {lab/funnel-osmometer};}%
@@ -185,4 +191,53 @@
 {\small 检索生物图元的参数、锚点和调用示例：\par
 \texttt{python tools/catalog.py --subject biology --json}\par\vspace{2mm}
 原卷出处见 \texttt{sources/biology-figures.json}。}
+\newpage
+\topic{减数分裂\,I}{教学模型取 $2n=4$。同源染色体长度相同，用深浅区分；每个着丝粒计一条染色体。}
+\plate{前期\,I · 联会}{prophase-i}{两对同源染色体形成两个四分体，共四条复制染色体。}{\pic[/utopia lab/meiosis stage=prophase-i] {lab/meiosis-cycle};}\hfill
+\plate{中期\,I · 同源配对排列}{metaphase-i}{两个四分体排列在赤道面附近，每条染色体仍有两条姐妹染色单体。}{\pic[/utopia lab/meiosis stage=metaphase-i] {lab/meiosis-cycle};}\par\vspace{12mm}
+\plate{后期\,I · 同源分离}{anaphase-i}{全细胞四条，每极两条。姐妹染色单体仍在同一个着丝粒处相连。}{\pic[/utopia lab/meiosis stage=anaphase-i] {lab/meiosis-cycle};}\hfill
+\plate{末期\,I · 胞质已分开}{telophase-i}{两个子细胞各两条，一长一短。两细胞合计四条复制染色体。}{\pic[/utopia lab/meiosis stage=telophase-i] {lab/meiosis-cycle};}
+\par\vspace{12mm}{\small 图元 \texttt{meiosis-cycle}。图中给出一种同源染色体的分配方式，可顺着长短和深浅追踪到下一页。}
+\newpage
+\topic{减数分裂\,II}{两列对应减\,I形成的两个子细胞。本模型采用对称胞质分裂。}
+\plate{前期\,II}{prophase-ii}{每细胞两条，分别保留两条姐妹染色单体。}{\pic[/utopia lab/meiosis stage=prophase-ii] {lab/meiosis-cycle};}\hfill
+\plate{中期\,II}{metaphase-ii}{每细胞的两个着丝粒分别排列在本细胞的赤道面上。}{\pic[/utopia lab/meiosis stage=metaphase-ii] {lab/meiosis-cycle};}\par\vspace{12mm}
+\plate{后期\,II · 着丝粒分裂}{anaphase-ii}{每个分裂中的细胞四条，每极两条；两个细胞合计八条子染色体。}{\pic[/utopia lab/meiosis stage=anaphase-ii] {lab/meiosis-cycle};}\hfill
+\plate{末期\,II · 胞质已分开}{telophase-ii}{四个子细胞，各有两条染色体。}{\pic[/utopia lab/meiosis stage=telophase-ii] {lab/meiosis-cycle};}
+\par\vspace{12mm}{\small 两次分裂之间没有第二次 DNA 复制。末期每个子核的计数与胞质分裂是否完成须分别注明。}
+\newpage
+\topic{动物细胞的有丝分裂}{教学模型取 $2n=4$。前期和中期画四条复制染色体；着丝粒分裂后，每条子染色体独立计数。植物细胞的细胞板见本图鉴第 3 页。}
+\plate{间期 · DNA 已复制}{interphase}{核内为弥散染色质，图中无法逐条计数。}{\pic[/utopia lab/animal mitosis phase=interphase] {lab/animal-mitosis};}\hfill
+\plate{前期}{prophase}{长短各一对，四个着丝粒。}{\pic[/utopia lab/animal mitosis phase=prophase] {lab/animal-mitosis};}\par\vspace{6mm}
+\plate{中期}{metaphase}{四条复制染色体排列在赤道面上。}{\pic[/utopia lab/animal mitosis phase=metaphase] {lab/animal-mitosis};}\hfill
+\plate{后期}{anaphase}{全细胞八条，左右两极各四条。}{\pic[/utopia lab/animal mitosis phase=anaphase] {lab/animal-mitosis};}\par\vspace{6mm}
+\plate{末期}{telophase}{细胞出现分裂沟，新形成的两个子核各有四条，图中已解螺旋。}{\pic[/utopia lab/animal mitosis phase=telophase] {lab/animal-mitosis};}\hfill
+\plate{胞质分裂完成}{cytokinesis}{两个子细胞各有四条染色体。}{\pic[/utopia lab/animal mitosis phase=cytokinesis] {lab/animal-mitosis};}
+\newpage
+\topic{核对染色体和基因标注}{同样是四个着丝粒，图的含义取决于题干是否给出全细胞染色体、是否发生了姐妹染色单体分离。}
+\plate{浙江 2023 年 6 月 · 第 17 题}{zhejiang-2023-q17}{甲有四条复制染色体。乙有四条子染色体，上方依次标 A、a，下方左侧标 A，右侧原卷留空。}{\pic {lab/zhejiang-2023-q17};}\hfill
+\plate{江苏 2024 · 第 17 题}{chromosome-genes-js2024}{题图仅示两对同源染色体。长染色体标 M、N 或 m、n；短染色体标 T 或 t。}{\pic {lab/chromosome-genes-js2024};}\par\vspace{9mm}
+\plate{密云一模 2020 · 第 5 题甲}{miyun2020-meiosis}{减\,I后期，每极两条。数字 1、2 在上，3、4 在下。}{\pic {lab/miyun2020-meiosis};}\hfill
+\plate{密云一模 2020 · 第 5 题乙}{miyun2020-mitosis}{有丝后期，每极四条。左侧长染色体上标 A、下标 a，两侧保留原题的大小写。}{\pic {lab/miyun2020-mitosis};}\par\vspace{8mm}
+\begin{center}\wideplate{顺义一模 2019 · 第 10 题}{shunyi-2019-division}{从左至右依次为减\,I后期、有丝后期、减\,II后期。按图中每个细胞计数依次为 4、8、4。}{\pic {lab/shunyi-2019-division};}\end{center}
+\newpage
+\topic{原卷中的特殊视图}{局部示意、核膜状态和显微照片各自提供不同证据。核型、染色体总数和标注落点分别记录。}
+\wideplate{辽宁 2023 · 第 11 题}{euglena-liaoning2023}{眼虫连续五格，核膜在分裂过程中保留。题干明示仅显示部分染色体。}{\pic {lab/euglena-liaoning2023};}\par\vspace{5mm}
+\wideplate{海南 2021 · 第 7 题}{mitotic-envelope-hainan2021}{按原图三个方位观察核膜解体与重建。局部膜片和深色条带不提供全细胞的染色体总数。}{\pic {lab/mitotic-envelope-hainan2021};}\par\vspace{6mm}
+\wideplate{江苏 2014 · 第 28 题}{spermatocyte-js2014}{只计原卷所画：甲为两条复制染色体，乙为两个分开的 V 形，丙每极一黑一白，丁每极一条复制染色体。}{\foreach \key [count=\i from 0] in {jia,yi,bing,ding}{\pic[/utopia lab/division panel=\key,/utopia lab/division caption=true] at ({2.35*\i},0) {lab/spermatocyte-js2014};}}
+\par\vspace{4mm}{\small 2024 年东城一模第 3 题四张显微照片，原样保留。原卷给定的体细胞染色体数与照片上可直接数出的条数分别登记。}
+\newpage
+\topic{实验装置的配套与对照}{按题目区分开放与密闭、测量与对照，核对液面、进出口、液滴位置和刻线。}
+\plate{昆明一中 2018 · 第 29 题甲}{hydroponic-leaf-assay}{叶片 a 在隔板左上方，根部浸入下方培养液。}{\pic {lab/hydroponic-leaf-assay};}\hfill
+\plate{昆明一中 2018 · 第 29 题乙}{belljar-leaf-manometer}{透明密闭小室内设缓冲液，水平毛细管中的液滴位于右侧。}{\pic {lab/belljar-leaf-manometer};}\par\vspace{5mm}
+\wideplate{全国\,II卷 2019 · 第 29 题}{coleoptile-auxin-assay}{对照整块琼脂和带云母片的装置，保留光照方向、左右分区和弯曲角。}{\pic {lab/coleoptile-auxin-assay};}\par\vspace{5mm}
+\wideplate{泰安二模 2023 · 第 21 题}{syringe-capillary-photosynthometer}{核对双孔塞、针筒、毛细管、水滴和 X 点。该扫描件的盆栽枝叶及瓶底局部失印。}{\pic {lab/syringe-capillary-photosynthometer};}
+\newpage
+\topic{生态调查器材}{2009 年宁夏理综第 32 题用四套吸虫器比较收集土壤小动物的方法。图中的底物、管长和纱布位置构成选项差异。}
+\wideplate{土壤动物吸虫器 · 原题四个选项}{soil-fauna-aspirators}{A 放干棉花，B 放湿棉花，C 盛水，D 盛酒精。按题图辨认吸气口与进虫管。}{\pic {lab/soil-fauna-aspirators};}
+\par\vspace{13mm}{\large\bfseries\color{clay} 回查卷源}\par\vspace{3mm}
+{\small 按地区列出真题与模拟卷\quad\texttt{python tools/catalog.py --papers 北京}\par
+查看指定题图的裁框、染色体形态与标注\quad\texttt{python tools/catalog.py --figures 密云 --json}\par
+逐图记录包含卷源链接、题号与图像摘要。}
+
 \end{document}
