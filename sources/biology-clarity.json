@@ -729,6 +729,25 @@
         "figure_ids": [
           "js14-q28-division"
         ]
+      },
+      {
+        "source": "zj22-field",
+        "original_sha256": "ea5d2e118df88c44e9d10c68355f7961c0e30175167a1eb4135cca95cb3bda16",
+        "source_size": [
+          671,
+          180
+        ],
+        "enhanced_size": [
+          2013,
+          540
+        ],
+        "mean_native_neighbor_difference": [
+          9.571,
+          11.162
+        ],
+        "figure_ids": [
+          "zj22-q11-field"
+        ]
       }
     ]
   }

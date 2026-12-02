@@ -47,7 +47,10 @@ def main():
         assert rows and [row["crop_sha256"] for row in rows] == review["source_crop_sha256"]
         assert all(row["clarity_review"] == review["id"] for row in rows)
         assert review["method"] and review["rounds"]
-    for photo in clarity["reading_copies"]["images"]:
+    reading_samples = clarity["reading_copies"]["images"]
+    covered = {key for photo in reading_samples for key in photo["figure_ids"]}
+    assert {row["id"] for row in figures if row["relation"] == "original-micrograph"} <= covered
+    for photo in reading_samples:
         assert set(photo["figure_ids"]) <= figure_ids and len(photo["original_sha256"]) == 64
         w, h = photo["source_size"]
         width, height = photo["enhanced_size"]
