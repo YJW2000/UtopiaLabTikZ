@@ -2,6 +2,17 @@
 
 在 LaTeX 题干、选项、答案或解析中绘制可编辑的仪器。图元有中文名称、读数参数和接线或连接锚点，可独立使用，也可作为题库的 Codex skill。先看[中文仪器图鉴与电表分度速查 PDF](examples/gallery.pdf)。
 
+## 生物实验器材与细胞模型
+
+[生物图鉴 PDF](examples/biology-atlas.pdf)收录显微观察器材、计数板与测微尺、动植物细胞、细胞器、高考装置图及其 TikZ 调用名。可用 `python tools/catalog.py --subject biology` 浏览，或用 `python tools/catalog.py 质壁分离 --subject biology --json` 取得参数与标注锚点。[可编辑图鉴源码](examples/biology-atlas.tex) · [卷别、题号和图源](sources/biology-figures.json)
+
+```latex
+\\begin{tikzpicture}
+  \\pic[/utopia lab/plasmolysis=.65] (cell) {lab/plasmolysed-cell};
+  \\draw (cell-wall) -- ++(.4,.35) node[right]{细胞壁};
+\\end{tikzpicture}
+```
+
 ## 输入读数，画一只表
 
 在安装了 TikZ 的 TeX Live 或 MiKTeX 中，把本仓库的 tex 目录内容复制到当前文档旁边。也可以用 Python 安装到个人 TEXMF 或项目技能目录。PowerShell 下可执行
@@ -114,6 +125,7 @@ connections 用 from 和 to 指定两端，例如 first.outlet 和 second.inlet�
 ```sh
 python -m pip install -r tools/requirements.txt
 python catalog/check_meter_scales.py
+python catalog/check_biology.py
 python benchmarks/burette/evaluate.py
 python tools/render_reference.py drawing.tex original.png rendered.png
 python tools/compare.py original.png rendered.png review.json measurements
@@ -121,6 +133,6 @@ python tools/compare.py original.png rendered.png review.json measurements
 
 滴定管对照附有裁图、TikZ 源码、区域坐标、叠图与差分图；可用已安装的 Chromium 或 Chrome 重新生成原始 SVG 的参考栅格。[公有领域滴定管基准与署名](benchmarks/burette/SOURCE.md)
 
-本版含 181 种图元（其中 149 项可用于化学）、103 套电表量程与分度、10 种化学组合模板。分液漏斗可用 `/utopia lab/funnel shape` 在 `pear`、`conical`、`spherical` 三种外形间切换，液面、分层与活塞继续按同一组参数控制。103 套电表预设中，8 套在考试题图中逐格核对，4 套有厂家量程与格数依据，74 套有量程依据且分格为示例，17 套为教学变体。
+本版含 208 种图元，其中 68 项可用于生物，149 项可用于化学，跨学科器材共用同一图元。生物图源另核对了 2013–2024 年间的 7 套高考试卷。图库另有 103 套电表量程与分度、10 种化学组合模板。分液漏斗可用 `/utopia lab/funnel shape` 在 `pear`、`conical`、`spherical` 三种外形间切换，液面、分层与活塞继续按同一组参数控制。103 套电表预设中，8 套在考试题图中逐格核对，4 套有厂家量程与格数依据，74 套有量程依据且分格为示例，17 套为教学变体。
 
 本项目的原创代码和图元采用 [MIT 许可](LICENSE)。引用试卷及外部资料的权利归相应权利人。

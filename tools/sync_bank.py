@@ -12,7 +12,10 @@ def ocr_catalog(subject):
     def read(name):
         return json.loads((ROOT / "catalog" / name).read_text(encoding="utf-8-sig"))
 
-    instruments = [{k: row[k] for k in ("id", "name", "aliases", "parameters", "anchors", "example")}
+    fields = ("id", "name", "aliases", "parameters", "anchors", "example")
+    if subject == "biology":
+        fields += ("usage",)
+    instruments = [{key: row[key] for key in fields if key in row}
                    for row in read("instruments.json") if subject in row["subjects"]]
     ids = {row["id"] for row in instruments}
     meters = [{k: row[k] for k in ("id", "instrument", "unit", "mode", "minimum", "maximum",
@@ -29,7 +32,8 @@ def sync(bank):
     plugin = bank / "services/agent_skills/plugins/utopia_lab_tikz"
     assets = plugin / "assets"
     files = [*sorted((ROOT / "tex").glob("utopia*.tex")), ROOT / "tex/utopialabtikz.sty",
-             *sorted((ROOT / "catalog").glob("*.json")), ROOT / "tools/assemble.py", ROOT / "LICENSE"]
+             *sorted((ROOT / "catalog").glob("*.json")), ROOT / "sources/biology-figures.json",
+             ROOT / "tools/assemble.py", ROOT / "LICENSE"]
     previous = assets / "version.json"
     if previous.is_file():
         old_files = json.loads(previous.read_text(encoding="utf-8-sig")).get("files", {})
@@ -48,18 +52,19 @@ def sync(bank):
     (assets / ".gitattributes").write_bytes(b"* text eol=lf\n")
     body = (ROOT / "skills/utopia-lab-tikz/SKILL.md").read_text(encoding="utf-8")
     body = body.replace("catalog/", "assets/catalog/").replace("用 tools/assemble.py", "用 assets/tools/assemble.py")
+    body = body.replace("sources/biology-figures.json", "assets/sources/biology-figures.json")
     body = body.replace("安装于本项目时可运行 python tools/catalog.py 仪器名。", "")
     body = body.replace("独立安装可用 `python tools/catalog.py --meters --unit V --max 3` 检索同量程的全部分度。", "")
     body = body.replace("使用 tools/compare.py 生成叠图、差分图和记录。", "在题目编辑器打开「对照与验收」生成叠图。")
     config = plugin / "manifest.json"
     subject = json.loads(config.read_text(encoding="utf-8-sig")).get("ocr_subject") if config.is_file() else None
     if subject is not None:
-        if subject not in {"physics", "math", "chemistry"}:
+        if subject not in {"physics", "math", "chemistry", "biology"}:
             raise ValueError(f"未知识别工具包 {subject}")
         body += (f"\n后台识图录题和 PDF 识别使用本题库的 {subject} 目录 assets/catalog/ocr.json。"
                  "后台调度会将所需仪器的参数、锚点及示例直接加入本次识别提示词。\n")
     (plugin / "SKILL.md").write_text(body, encoding="utf-8")
-    manifest = {"version": "0.1.0", "files": {
+    manifest = {"version": "0.2.0", "files": {
         file.relative_to(ROOT).as_posix(): hashlib.sha256((assets / file.relative_to(ROOT)).read_bytes()).hexdigest() for file in files}}
     # The application manifest belongs to this checkout. Never infer the bank
     # from a user's data directory, an OCR page or the current Git branch.

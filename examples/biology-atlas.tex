@@ -1,0 +1,188 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage[margin=18mm,top=21mm,bottom=19mm]{geometry}
+\usepackage{utopialabtikz,graphicx,adjustbox,fancyhdr,fontspec}
+\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{}
+\definecolor{clay}{HTML}{8C4834}\definecolor{muted}{HTML}{63574F}
+\definecolor{paper}{HTML}{FDFAF5}\pagecolor{paper}
+\pagestyle{fancy}\fancyhf{}\lhead{\small 高中生物实验与细胞结构}\rhead{\small UtopiaLabTikZ}\cfoot{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}
+\newcommand{\topic}[2]{{\LARGE\bfseries\color{clay} #1}\par\vspace{2mm}{\small #2}\par\vspace{5mm}}
+\newcommand{\card}[4]{\begin{minipage}[t]{.322\linewidth}\centering
+  \parbox[c][30mm][c]{\linewidth}{\centering\adjustbox{max width=.94\linewidth,max totalheight=29mm}{\begin{tikzpicture}[scale=1.16,transform shape]#4\end{tikzpicture}}}\par
+  {\small\bfseries #1}\par{\fontsize{7}{8}\selectfont\ttfamily #2}\par
+  {\footnotesize\color{muted}#3}\end{minipage}}
+\newcommand{\plate}[4]{\begin{minipage}[t]{.485\linewidth}\centering
+  \parbox[c][40mm][c]{\linewidth}{\centering\adjustbox{max width=.96\linewidth,max totalheight=39mm}{\begin{tikzpicture}[scale=1.45,transform shape]#4\end{tikzpicture}}}\par
+  {\bfseries #1}\par{\footnotesize\ttfamily #2}\par{\small\color{muted}#3}\end{minipage}}
+\begin{document}
+\topic{高考题中的生物图}{每幅线稿可在题干、选项或解析中单独调用。卷别和题号对应公开试题中的具体图形。}
+\plate{渗透作用装置}{funnel-osmometer}{2013 江苏第 27 题。漏斗口覆膜，内外液面分别接到高度差的两端。}{\pic[/utopia lab/bath level=.625,/utopia lab/osmotic head=.605] (device) {lab/funnel-osmometer};}%
+\hfill%
+\plate{临时装片换液}{wicking-slide}{2014 江苏第 15 题。滴管与吸水纸位于盖玻片两侧。}{\pic[/utopia lab/wicking paper=1,/utopia lab/wicking dropper=1] (device) {lab/wicking-slide};}\par\vspace{4mm}
+\plate{色素层析结果}{pigment-strip-pair}{2015 江苏第 21 题。对照两条滤纸的色素带位置与宽度。}{\pic[/utopia lab/normal caption={正常光照},/utopia lab/strong caption={强光照},/utopia lab/baseline caption={点样线}] (device) {lab/pigment-strip-pair};}%
+\hfill%
+\plate{线粒体局部结构}{mitochondrion-js2024}{2024 江苏第 6 题。保留纵向轮廓、嵴、气体箭头和题图编号。}{\pic[/utopia lab/exam markings=on] (device) {lab/mitochondrion-js2024};}\par\vspace{4mm}
+\plate{叶绿体剖开图}{chloroplast-hn2021}{2021 湖南第 18 题图 a。包膜开口内可见基粒和相连的膜片。}{\pic (device) {lab/chloroplast-hn2021};}%
+\hfill%
+\plate{叶绿体平面图}{chloroplast}{2015 江苏第 26 题第 5 个图形。包膜内五组叠片由膜片连接。}{\pic[/utopia lab/plastid view=js2015] (c) {lab/chloroplast};}\par\vspace{4mm}
+\newpage
+\topic{细胞结构与形态}{先辨认材料与观察尺度。成熟绿色植物细胞可见的叶绿体，不应套用于洋葱鳞片叶外表皮；显微照片保留原始像素。}
+\card{成熟绿色植物细胞模式图}{plant-cell}{细胞壁、中央大液泡、细胞核}{\pic (device) {lab/plant-cell};}%
+\hfill%
+\card{动物细胞模式图}{animal-cell}{细胞膜与细胞核}{\pic (device) {lab/animal-cell};}%
+\hfill%
+\card{洋葱鳞片叶表皮细胞质壁分离}{plasmolysed-cell}{可调原生质体收缩程度}{\pic[/utopia lab/plasmolysis=.65] (device) {lab/plasmolysed-cell};}\par\vspace{4mm}
+\card{细胞核结构模式图}{cell-nucleus}{}{\pic (device) {lab/cell-nucleus};}%
+\hfill%
+\card{细胞膜磷脂双分子层切面}{membrane-bilayer}{区分亲水头和疏水尾}{\pic (device) {lab/membrane-bilayer};}%
+\hfill%
+\card{粗面内质网及核糖体}{rough-endoplasmic-reticulum}{}{\pic (device) {lab/rough-endoplasmic-reticulum};}\par\vspace{4mm}
+\card{高尔基体与囊泡}{golgi-apparatus}{}{\pic (device) {lab/golgi-apparatus};}%
+\hfill%
+\card{线粒体纵剖面}{mitochondrion}{}{\pic (device) {lab/mitochondrion};}%
+\hfill%
+\card{叶绿体结构模式图}{chloroplast}{}{\pic (device) {lab/chloroplast};}\par\vspace{4mm}
+\card{双子叶植物气孔与保卫细胞}{stomatal-apparatus}{可调气孔开度}{\pic[/utopia lab/stoma opening=.65] (device) {lab/stomatal-apparatus};}%
+\hfill%
+\card{植物细胞有丝分裂时相}{plant-mitosis}{可切换五种观察状态}{\pic[/utopia lab/mitosis phase=metaphase] (device) {lab/plant-mitosis};}%
+\hfill%
+\card{2024年江苏卷第10题反射弧神经元局部}{neuron-js2024}{}{\pic[/utopia lab/exam markings=on] (device) {lab/neuron-js2024};}\par\vspace{4mm}
+\newpage
+\topic{同一模型的不同状态}{用同一图元并排表示连续变化。各图使用同一比例与方向，结构位置随参数变化。}
+\card{壁与原生质层贴合}{plasmolysed-cell}{plasmolysis = 0}{\pic[/utopia lab/plasmolysis=0] (view) {lab/plasmolysed-cell};}%
+\hfill%
+\card{部分分离}{plasmolysed-cell}{plasmolysis = .45}{\pic[/utopia lab/plasmolysis=.45] (view) {lab/plasmolysed-cell};}%
+\hfill%
+\card{较明显分离}{plasmolysed-cell}{plasmolysis = .9}{\pic[/utopia lab/plasmolysis=.9] (view) {lab/plasmolysed-cell};}\par\vspace{5mm}
+\card{分裂间期}{plant-mitosis}{mitosis phase = interphase}{\pic[/utopia lab/mitosis phase=interphase] (view) {lab/plant-mitosis};}%
+\hfill%
+\card{前期}{plant-mitosis}{mitosis phase = prophase}{\pic[/utopia lab/mitosis phase=prophase] (view) {lab/plant-mitosis};}%
+\hfill%
+\card{中期}{plant-mitosis}{mitosis phase = metaphase}{\pic[/utopia lab/mitosis phase=metaphase] (view) {lab/plant-mitosis};}\par\vspace{5mm}
+\card{后期}{plant-mitosis}{mitosis phase = anaphase}{\pic[/utopia lab/mitosis phase=anaphase] (view) {lab/plant-mitosis};}%
+\hfill%
+\card{末期}{plant-mitosis}{mitosis phase = telophase}{\pic[/utopia lab/mitosis phase=telophase] (view) {lab/plant-mitosis};}\par\vspace{5mm}
+\card{气孔关闭}{stomatal-apparatus}{stoma opening = 0}{\pic[/utopia lab/stoma opening=0] (view) {lab/stomatal-apparatus};}%
+\hfill%
+\card{部分开放}{stomatal-apparatus}{stoma opening = .5}{\pic[/utopia lab/stoma opening=.5] (view) {lab/stomatal-apparatus};}%
+\hfill%
+\card{气孔开放}{stomatal-apparatus}{stoma opening = 1}{\pic[/utopia lab/stoma opening=1] (view) {lab/stomatal-apparatus};}\par\vspace{4mm}
+\newpage
+\topic{显微观察与计数}{按原题区分整机、镜头、玻片、实际视野和放大的计数区域。爪蟾精巢分裂图为江苏 2014 年第 28 题的观察示意。}
+\card{学生单目显微镜}{microscope}{}{\pic (device) {lab/microscope};}%
+\hfill%
+\card{显微镜目镜}{eyepiece}{}{\pic[/utopia lab/label={10$\times$}] (device) {lab/eyepiece};}%
+\hfill%
+\card{显微镜物镜与载玻片}{objective}{}{\pic[/utopia lab/gap=.7,/utopia lab/label={7 mm}] (device) {lab/objective};}\par\vspace{5mm}
+\card{载玻片与盖玻片}{slide}{}{\pic (device) {lab/slide};}%
+\hfill%
+\card{盖玻片边缘滴液与吸水纸装片}{wicking-slide}{}{\pic[/utopia lab/wicking paper=1,/utopia lab/wicking dropper=1] (device) {lab/wicking-slide};}%
+\hfill%
+\card{圆形显微视野与指针}{microscope-field}{}{\pic[/utopia lab/field pointer=1,/utopia lab/field angle=35] (device) {lab/microscope-field};}\par\vspace{5mm}
+\card{目镜测微尺视场}{ocular-reticle}{}{\pic[/utopia lab/reticle ticks=40,/utopia lab/reticle angle=0] (device) {lab/ocular-reticle};}%
+\hfill%
+\card{载物台测微尺}{stage-micrometer}{}{\pic[/utopia lab/label={1 mm/100},/utopia lab/stage ticks=100] (device) {lab/stage-micrometer};}%
+\hfill%
+\card{血细胞计数板}{counting-slide}{}{\pic (device) {lab/counting-slide};}\par\vspace{5mm}
+\card{血细胞计数板中央方格放大图}{counting-grid}{}{\pic[/utopia lab/grid groups=5,/utopia lab/grid rules=2] (device) {lab/counting-grid};}%
+\hfill%
+\card{手持放大镜}{hand-lens}{}{\pic (device) {lab/hand-lens};}%
+\hfill%
+\card{非洲爪蟾精巢切片细胞分裂示意图（2014江苏）}{spermatocyte-js2014}{}{\pic[/utopia lab/division panel=ding] (device) {lab/spermatocyte-js2014};}\par\vspace{5mm}
+\newpage
+\topic{取材、量取与测量}{按题图设置刻度、示数和液面，制图时用具名锚点连接标注。}
+\card{解剖剪}{dissecting-scissors}{}{\pic[/utopia lab/scissor opening=19] (device) {lab/dissecting-scissors};}%
+\hfill%
+\card{解剖针}{mounted-needle}{}{\pic (device) {lab/mounted-needle};}%
+\hfill%
+\card{镊子}{forceps}{}{\pic (device) {lab/forceps};}\par\vspace{5mm}
+\card{可调移液器}{micropipette}{}{\pic (device) {lab/micropipette};}%
+\hfill%
+\card{单标线移液管}{pipette}{}{\pic (device) {lab/pipette};}%
+\hfill%
+\card{胶头滴管}{dropper}{}{\pic (device) {lab/dropper};}\par\vspace{5mm}
+\card{量筒}{graduated-cylinder}{}{\pic[/utopia lab/maximum=50,/utopia lab/divisions=25,/utopia lab/reading=24,/utopia lab/unit=mL] (device) {lab/graduated-cylinder};}%
+\hfill%
+\card{玻璃液柱温度计}{thermometer}{}{\pic[/utopia lab/maximum=100,/utopia lab/divisions=50,/utopia lab/reading=68] (device) {lab/thermometer};}%
+\hfill%
+\card{电子天平}{electronic-balance}{}{\pic[/utopia lab/reading=12.40,/utopia lab/unit=g] (device) {lab/electronic-balance};}\par\vspace{5mm}
+\card{托盘天平}{balance}{}{\pic (device) {lab/balance};}%
+\hfill%
+\card{刻度尺}{ruler}{}{\pic[/utopia lab/maximum=3,/utopia lab/divisions=3,/utopia lab/unit=cm] (device) {lab/ruler};}%
+\hfill%
+\card{单圈机械秒表}{stopwatch}{}{\pic[/utopia lab/maximum=60,/utopia lab/divisions=60,/utopia lab/reading=42,/utopia lab/unit=s] (device) {lab/stopwatch};}\par\vspace{5mm}
+\newpage
+\topic{生物实验与野外调查}{实验图中的色带、样方格线和液面高度均可单独绘制。}
+\card{样方框}{quadrat-frame}{}{\pic[/utopia lab/quadrat divisions=3] (device) {lab/quadrat-frame};}%
+\hfill%
+\card{色素纸层析滤纸条}{chromatography-strip}{}{\pic[/utopia lab/pigment bands={2.303/.071,1.942/.093,1.082/.214,.842/.136}] (device) {lab/chromatography-strip};}%
+\hfill%
+\card{两种光照下的色素层析比较图}{pigment-strip-pair}{}{\pic[/utopia lab/normal caption={正常光照},/utopia lab/strong caption={强光照},/utopia lab/baseline caption={点样线}] (device) {lab/pigment-strip-pair};}\par\vspace{5mm}
+\card{半透膜长颈漏斗渗透装置}{funnel-osmometer}{}{\pic[/utopia lab/bath level=.625,/utopia lab/osmotic head=.605] (device) {lab/funnel-osmometer};}%
+\hfill%
+\card{恒温水浴锅}{water-bath}{}{\pic[/utopia lab/label={37~$^\circ$C}] (device) {lab/water-bath};}%
+\hfill%
+\card{比色杯}{cuvette}{}{\pic (device) {lab/cuvette};}\par\vspace{5mm}
+\card{分光光度计}{photometer}{}{\pic[/utopia lab/label={0.49}] (device) {lab/photometer};}%
+\hfill%
+\card{pH 计}{ph-meter}{}{\pic[/utopia lab/reading=7.20] (device) {lab/ph-meter};}%
+\hfill%
+\card{培养皿}{petri-dish}{}{\pic (device) {lab/petri-dish};}\par\vspace{5mm}
+\card{恒温培养箱}{incubator}{}{\pic[/utopia lab/label={25}] (device) {lab/incubator};}%
+\hfill%
+\card{台式离心机}{centrifuge}{}{\pic (device) {lab/centrifuge};}%
+\hfill%
+\card{研钵与研杵}{mortar}{}{\pic (device) {lab/mortar};}\par\vspace{5mm}
+\newpage
+\topic{玻璃器皿与实验支架}{生物题与其他学科共用同一套原生器皿，按题中出现的器件选择。}
+\card{烧杯}{beaker}{}{\pic[/utopia lab/level=.55,/utopia lab/capacity={250 mL}] (device) {lab/beaker};}%
+\hfill%
+\card{锥形瓶}{erlenmeyer}{}{\pic (device) {lab/erlenmeyer};}%
+\hfill%
+\card{试管}{test-tube}{}{\pic (device) {lab/test-tube};}\par\vspace{5mm}
+\card{玻璃漏斗}{funnel}{}{\pic (device) {lab/funnel};}%
+\hfill%
+\card{双管洗气瓶}{wash-bottle}{}{\pic (device) {lab/wash-bottle};}%
+\hfill%
+\card{集气瓶与玻璃片}{gas-jar}{}{\pic (device) {lab/gas-jar};}\par\vspace{5mm}
+\card{细口试剂瓶}{stoppered-bottle}{}{\pic[/utopia lab/label=蒸馏水] (device) {lab/stoppered-bottle};}%
+\hfill%
+\card{表面皿}{watch-glass}{}{\pic (device) {lab/watch-glass};}%
+\hfill%
+\card{玻璃导气管}{delivery-tube}{}{\pic (device) {lab/delivery-tube};}\par\vspace{5mm}
+\card{玻璃棒}{glass-rod}{}{\pic (device) {lab/glass-rod};}%
+\hfill%
+\card{U 形液柱压强计}{u-tube}{}{\pic (device) {lab/u-tube};}%
+\hfill%
+\card{刻度注射器}{syringe}{}{\pic[/utopia lab/maximum=10,/utopia lab/divisions=20,/utopia lab/reading=4.5] (device) {lab/syringe};}\par\vspace{5mm}
+\newpage
+\topic{夹持与支承}{铁架台的夹持点与胶塞孔位可连接到相邻器件。}
+\card{铁架台与铁夹}{stand}{}{\pic[/utopia lab/level=.72] (device) {lab/stand};}%
+\hfill%
+\card{试管架}{rack}{}{\pic (device) {lab/rack};}%
+\hfill%
+\card{酒精灯}{spirit-lamp}{}{\pic (device) {lab/spirit-lamp};}\par\vspace{5mm}
+\card{三脚架与陶土网}{tripod}{}{\pic (device) {lab/tripod};}%
+\hfill%
+\card{双孔橡皮塞}{rubber-stopper}{}{\pic (device) {lab/rubber-stopper};}%
+\hfill%
+\card{弹簧止水夹}{pinch-clamp}{}{\pic (device) {lab/pinch-clamp};}\par\vspace{5mm}
+\vspace{3mm}{\large\bfseries\color{clay}江苏 2014 年第 28 题的四幅局部图}\par
+{\small 保留原图的黑白填充、着丝粒位置和缢缩外形。各图只显示题图所画的染色体。}\par\vspace{2mm}
+\begin{center}\begin{tikzpicture}
+\foreach \phase/\xx/\caption in {jia/0/甲,yi/3.4/乙,bing/6.8/丙,ding/10.2/丁}{
+  \pic[/utopia lab/division panel=\phase,scale=.86] at (\xx,0) {lab/spermatocyte-js2014};
+  \node at (\xx,-1.55) {\caption};}
+\end{tikzpicture}\end{center}
+\vspace{3mm}{\large\bfseries\color{clay}在题目中调用}\par
+\begin{verbatim}
+\usepackage{utopialabtikz}
+% In the question body:
+\begin{tikzpicture}
+  \pic[/utopia lab/osmotic head=.605] (osm) {lab/funnel-osmometer};
+\end{tikzpicture}
+\end{verbatim}
+{\small 检索生物图元的参数、锚点和调用示例：\par
+\texttt{python tools/catalog.py --subject biology --json}\par\vspace{2mm}
+原卷出处见 \texttt{sources/biology-figures.json}。}
+\end{document}
