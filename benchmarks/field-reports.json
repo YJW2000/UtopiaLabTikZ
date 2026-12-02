@@ -711,48 +711,48 @@
       "page_url": "https://www.gaokzx.com/c/202203/59407.html",
       "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/1cf3ef45-a8af-4dd8-b517-f2c9ae987bfa.pdf"
     },
-    "status": "unverified",
+    "status": "verified",
     "dimensions": [
       147,
       150
     ],
     "original_sha256": "3d425ce5e31ed1c1cc14b099ca50ebff6f2259a9b6a5abf29aa8163552a1a079",
-    "rendered_sha256": "c1066c2fe34fbb7ab5e097e2d976e909936333b2478cc0b95aca65beb7bb22ac",
+    "rendered_sha256": "2a6e0dd8bd4d7800fad940bcd2537c6352e9346a01236988657ee05d12d7c7e5",
     "regions": [
       {
         "name": "仪器前景",
         "pixels": 5472,
-        "matching_pixels": 5333,
-        "fraction": 0.9745979532163743,
+        "matching_pixels": 5373,
+        "fraction": 0.9819078947368421,
         "displaced_edge_pixels": 0,
         "passed": true
       },
       {
         "name": "长短气管及入口出口箭头",
         "pixels": 2210,
-        "matching_pixels": 2209,
-        "fraction": 0.9995475113122172,
+        "matching_pixels": 2210,
+        "fraction": 1.0,
         "displaced_edge_pixels": 0,
         "passed": true
       },
       {
         "name": "长管浸入液面及末端",
         "pixels": 2585,
-        "matching_pixels": 2447,
-        "fraction": 0.9466150870406189,
+        "matching_pixels": 2486,
+        "fraction": 0.9617021276595744,
         "displaced_edge_pixels": 0,
-        "passed": false
+        "passed": true
       },
       {
         "name": "塞子和瓶肩",
         "pixels": 1712,
-        "matching_pixels": 1711,
-        "fraction": 0.9994158878504673,
+        "matching_pixels": 1712,
+        "fraction": 1.0,
         "displaced_edge_pixels": 0,
         "passed": true
       }
     ],
-    "note": "仍需复核的区域为长管浸入液面及末端。"
+    "note": "已核对器皿轮廓、液面及题中结构。"
   },
   {
     "figure": "test-tube-open",
