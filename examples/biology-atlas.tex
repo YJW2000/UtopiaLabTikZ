@@ -233,11 +233,24 @@
 \wideplate{全国\,II卷 2019 · 第 29 题}{coleoptile-auxin-assay}{对照整块琼脂和带云母片的装置，保留光照方向、左右分区和弯曲角。}{\pic {lab/coleoptile-auxin-assay};}\par\vspace{5mm}
 \wideplate{泰安二模 2023 · 第 21 题}{syringe-capillary-photosynthometer}{核对双孔塞、针筒、毛细管、水滴和 X 点。该扫描件的盆栽枝叶及瓶底局部失印。}{\pic {lab/syringe-capillary-photosynthometer};}
 \newpage
-\topic{生态调查器材}{2009 年宁夏理综第 32 题用四套吸虫器比较收集土壤小动物的方法。图中的底物、管长和纱布位置构成选项差异。}
-\wideplate{土壤动物吸虫器 · 原题四个选项}{soil-fauna-aspirators}{A 放干棉花，B 放湿棉花，C 盛水，D 盛酒精。按题图辨认吸气口与进虫管。}{\pic {lab/soil-fauna-aspirators};}
+\topic{生态调查器材}{2009 年宁夏理综第 32 题第（2）问用四套吸虫器收集土壤小动物。比较四种底部材料，同时核对各装置共用的长短管和纱布位置。}
+\wideplate{土壤动物吸虫器 · 原题四组器具}{soil-fauna-aspirators}{A 放干棉花，B 放湿棉花，C 盛水，D 盛酒精。按题图辨认吸气口与进虫管。}{\pic {lab/soil-fauna-aspirators};}
 \par\vspace{13mm}{\large\bfseries\color{clay} 回查卷源}\par\vspace{3mm}
 {\small 按地区列出真题与模拟卷\quad\texttt{python tools/catalog.py --papers 北京}\par
 查看指定题图的裁框、染色体形态与标注\quad\texttt{python tools/catalog.py --figures 密云 --json}\par
 逐图记录包含卷源链接、题号与图像摘要。}
+
+\newpage
+\topic{人体细胞的膜性结构}{江苏 2024 年生物第 2 题。圈号、引线和细胞结构各自可编辑。放大后可以沿引线找到原卷指向的位置。}
+\begin{center}
+\begin{tikzpicture}[scale=2.45,transform shape]
+  \pic[/utopia lab/exam markings=on] (cell) {lab/secretory-cell-js2024};
+\end{tikzpicture}\par\vspace{2mm}
+{\footnotesize\ttfamily secretory-cell-js2024}
+\end{center}\par\vspace{7mm}
+\plate{线粒体 · 江苏 2024 第 6 题}{mitochondrion-js2024}{沿双层膜追踪轮廓，再查嵴的转折、气体箭头和圈号。}{\pic {lab/mitochondrion-js2024};}\hfill
+\plate{叶绿体 · 湖南 2021 第 18 题}{chloroplast-hn2021}{沿四条引线核对光合膜系和包膜的位置。}{\pic {lab/chloroplast-hn2021};}
+\par\vspace{10mm}
+{\small 这三幅图均为原生 TikZ。整细胞图以原卷 $176\times133$ 像素图为坐标基准，重新排印「溶酶体」及四个圈号。可用 \texttt{exam markings=off} 单独显示细胞结构。}
 
 \end{document}

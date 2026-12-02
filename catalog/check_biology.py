@@ -38,6 +38,20 @@ def main():
     figures = evidence["figures"]
     figure_ids = {row["id"] for row in figures}
     assert len(figure_ids) == len(figures)
+    clarity = json.loads((ROOT / "sources/biology-clarity.json").read_text(encoding="utf-8"))
+    by_id = {row["id"]: row for row in figures}
+    reviews = {review["id"]: review for review in clarity["reviews"]}
+    assert len(reviews) == len(clarity["reviews"])
+    for review in reviews.values():
+        rows = [by_id[key] for key in review["figure_ids"]]
+        assert rows and [row["crop_sha256"] for row in rows] == review["source_crop_sha256"]
+        assert all(row["clarity_review"] == review["id"] for row in rows)
+        assert review["method"] and review["rounds"]
+    for photo in clarity["reading_copies"]["images"]:
+        assert set(photo["figure_ids"]) <= figure_ids and len(photo["original_sha256"]) == 64
+        w, h = photo["source_size"]
+        width, height = photo["enhanced_size"]
+        assert width >= w and height >= h and width * h == height * w
     papers = json.loads((ROOT / "sources/biology-paper-selection.json").read_text(encoding="utf-8"))["papers"]
     assert set().union(*(set(row["figure_ids"]) for row in papers)) == figure_ids
     for paper in papers:
