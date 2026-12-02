@@ -95,6 +95,12 @@ connections 用 from 和 to 指定两端，例如 first.outlet 和 second.inlet�
 
 每个电表档位均记录依据。原题数过的小格、厂商明确给出的总格数、有规格支持量程的示例分格、纯教学示例分别标注。对照指定试卷时，须核对原卷标数、格数、端子和指针读数。[表盘逐项证据](sources/meter-evidence.csv)
 
+## 后台识别使用的仪器
+
+三个题库分别在插件的 `manifest.json` 中指定 `ocr_subject`。运行 `python tools/sync_bank.py <题库项目目录>` 时，会按此字段生成该题库的 `assets/catalog/ocr.json`。图元、分度预设和组合装置都从同一版图库筛出。
+
+识图录题、答案截图和 PDF 逐页识别都会向后台 CLI 说明如何查询本题库仪器。PDF 文字层可提前定位仪器；扫描图需要查图元时，后台带原图继续识别，提供对应参数、锚点和示例。普通题直接转录。[物理题库](https://github.com/YJW2000/UtopiaPhyCyclus) · [数学题库](https://github.com/YJW2000/UtopiaMath) · [化学题库](https://github.com/YJW2000/UtopiaChem)
+
 ## 题库内切换
 
 在题库设置选择「自动」「原图」或「重绘图」。单题编辑器可对单幅图选「跟随项目」「原图」或「重绘图」，还可以调整图的分类。自动模式原位排可复刻线稿的 TikZ；实物图、无法可靠复刻的图及编译失败的候选使用原图。原始裁图随题保存在“相关图”，用于核对及手动切换。对照工具生成原图、重绘图与叠图，可标出读数、端子等关键局部。独立安装只含图库与技能，切换控件随题库应用提供。[题库项目](https://github.com/YJW2000/UtopiaPhyCyclus)
