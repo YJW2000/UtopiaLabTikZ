@@ -1,0 +1,36 @@
+﻿paper_id,pdf_page,question,section,figure,instrument_names,x0,y0,x1,y1,native_width_px,native_height_px,kind,contained_vector_paths,source_pdf_sha256
+exam-2022-d97839267443,2,9 (2),题干,battery-circuit,滑动变阻器/电流表/电压表/开关,89.85,387.47,327.82,489.72,661,284,native_bitmap,,fa982d27ee5d500ff112047e18eee8c10b4fab0242f7545386a411ea5303c6d1
+exam-2022-d97839267443,2,9 (1),题干,vernier-scale,十等分游标卡尺,374.95,186.8,505.1,228.75,380,122,native_bitmap,,fa982d27ee5d500ff112047e18eee8c10b4fab0242f7545386a411ea5303c6d1
+exam-2023-98727fdd3bf0,2,9 (2),题干,multimeter-reading,多用电表,368.3,509.9,505.45,576.8,380,185,native_bitmap,,9ec0ff21ac1935e4a34cdee54fde878dc95d6fea19bee5d554972dbbc97c56cd
+exam-2023-98727fdd3bf0,2,9 (2),题干,terminal-wiring,滑动变阻器/电流表/电压表/开关/电源,370.3,603.59,504.65,715.04,370,307,native_bitmap,,9ec0ff21ac1935e4a34cdee54fde878dc95d6fea19bee5d554972dbbc97c56cd
+exam-2024-28adbafab825,3,23,题干,multimeter-probes,多用电表,335.45,73.5,505.3,237.75,275,266,native_bitmap,,2a3939632f047a8cb0c804fd358a1269c0f1a875f7b04ede83cfe036000e33f8
+exam-2022-c7865bb3b21a,2,23,题干,ammeter-voltmeter,毫安表/电压表,90.0,683.405,354.3,766.44,734,230,native_bitmap,,c88bcf87e1a6c7c996d7b7076c256fb4041d718ef5b4d6e0b9627f4d3e043da4
+mock-2021-4d5e9fc5485d,5,14,题干,syringe-collection,注射器/止水夹/试管/集气装置/导气管,58.875,381.64,207.055,509.84,197,170,native_bitmap,,ac563815e7fa810826b4856e826dee95e8ca7aa27836ed08a80e4362feb7f934
+mock-2023-217e87201da4,8,19,题干,salt-bridge,U形管/电压表/电极/开关/盐桥,210.05,642.664,384.9,743.534,348,213,native_bitmap,,fd72f0d4aea7b0abffb753564244728642e89b2eb633832c68cb867338cc0084
+exam-2022-191d459fddc2,2,5,选项B,separatory-funnel-and-beaker,分液漏斗/烧杯/铁架台,182.8,59.675,245.1,151.92,181,268,native_bitmap,,5c833a9fe3e697a5703dbd4777a3bb6e290feba398a482b08a85acc7a49346e1
+exam-2024-ab615d5a723e,2,6,选项B,burette-erlenmeyer,滴定管/锥形瓶,147.075,448.025,173.325,546.275,80,300,native_bitmap,,b2bd2ca630c5a2e035447a0ef4e68af3b737c3ba1f71d417aeb55b86a55d565d
+exam-2024-ab615d5a723e,2,6,选项C,volumetric-flask-transfer,容量瓶/烧杯/玻璃棒,249.925,448.025,290.425,546.275,123,300,native_bitmap,,b2bd2ca630c5a2e035447a0ef4e68af3b737c3ba1f71d417aeb55b86a55d565d
+exam-2024-cf700ea5d3c9,2,6,选项B,beaker-test-paper,烧杯,149.575,214.925,229.075,290.675,242,231,native_bitmap,,789268c700ee95c69118dd211bf3d2d35d62b187df069776b2a373ddf982ac0c
+exam-2024-cf700ea5d3c9,2,6,选项A,burette-hand,滴定管,60.375,212.675,129.375,292.925,210,245,native_bitmap,,789268c700ee95c69118dd211bf3d2d35d62b187df069776b2a373ddf982ac0c
+exam-2024-cf700ea5d3c9,2,6,选项C,test-tube-heating,试管/试管夹/酒精灯,274.625,216.425,341.375,289.175,203,222,native_bitmap,,789268c700ee95c69118dd211bf3d2d35d62b187df069776b2a373ddf982ac0c
+exam-2024-cf700ea5d3c9,2,6,选项D,dropper-test-tube,胶头滴管/试管,376.925,205.55,418.175,300.05,126,288,native_bitmap,,789268c700ee95c69118dd211bf3d2d35d62b187df069776b2a373ddf982ac0c
+mock-2023-66ff8da15b10,2,6,题干,flask-beaker,烧瓶/烧杯/导气管/铁架台,476.8,108.5,532.146,220.05,169,341,native_bitmap,,168d51af4b55199a63a0527aa6cbdf78646a6be9050c9736c1605a7f76da3d76
+exam-2023-2ea3ef5c3d34,3,23,题干,micrometer-pendulum,螺旋测微器,357.95,72.0,504.75,146.35,407,206,native_bitmap,,fdd0a823810d87139a93ddf3a851e793b1a9247c70e8c4f64a9f6d5032676a55
+mock-2022-bd7be5c201b1,3,10,题干甲乙,milliammeter-5ma,毫安表,318.0,419.45,553.8,561.1,721,433,native_bitmap,,1d757be816a0cfe922c51523cfcd988fad0015e25361c927da2493bd0945e704
+mock-2022-da854da14b11,4,15 (1),题干图1,multimeter-resistance-scale,多用电表,37.9,517.35,361.24,645.45,737,292,native_bitmap,,2829d272b0a981ca73a7f79ac4a1afc54f0f923cd51f203d1c61679a9295bc70
+exam-2017-d13daa2cdbc3,8,23,题干,homebuilt-multimeter-scale,多用电表,111.0,433.8,543.0,593.04,841,310,native_bitmap,,2cc314ce8635a320ffc924bd66e9963460a9dcbeab7f4701b967b8cddeddf391
+exam-2024-daa0b2ed2cbd,8,12 (1),题干图1与图2,multimeter-and-led,多用电表/表笔,90.0,184.8,287.81,286.75,1007,519,native_bitmap,,390b9acbb593dee24b1f284ad508979d8e55e6eee7def4a47437aeea53d251f4
+mock-2022-7437f11c677e,5,15 (1),题干,multimeter-times-ten,多用电表,37.9,36.0,210.34,145.05,389,246,native_bitmap,,49ac49fdce8427805407798faee0df315115915f597c0f6e4c895f07eb50e552
+exam-2025-267d7a85a224,6,11 (2),题干图c,multimeter-dc-reading,多用电表,201.65,449.54,393.55,568.04,800,494,native_bitmap,,4fb5a21f046934040c6373ba885bd3e77a5e3bf2791fef46c2f8f272e14f57a8
+mock-2020-b641844d2a99,4,16 (1),题干图12,vernier-caliper-sphere,游标卡尺,168.12,526.08,448.08,669.84,567,291,native_bitmap,,85576411c54d522b3acf23916b3de801499b90b1f89b0009ca26c0008938957e
+mock-2020-b641844d2a99,5,16 (2),题干图13,stopwatch-dual-hand,机械秒表,213.96,36.0,403.44,251.04,357,405,native_bitmap,,85576411c54d522b3acf23916b3de801499b90b1f89b0009ca26c0008938957e
+exam-2025-150ea1a6dfe3,7,15 (2),题干图1图2,double-slit-and-measuring-head,双缝干涉仪/测量头,90.0,218.75,502.4,324.6,1200,308,native_bitmap,,b5349a1eff3d908dccf36d11eda8dd409eaace294799c4d30ee8b3484fba036b
+exam-2026-427fc09d2970,11,14-II (1),题干图1至3,multimeter-selector-scale,多用电表,90.0,76.2,443.55,208.19,1200,448,native_bitmap,,efab4d0e5755966e3586f9b140a57c2b015462f8ca97fb3e1ee3d6d2341ca53a
+exam-2021-81c31c5be86f,6,16 (1),题干图1,multimeter-times-one,多用电表,54.0,99.05,308.25,241.55,776,435,native_bitmap,,f8e942852b708cda0229d0209baccd8eca11810f48527f98096ae9fe169c9906
+exam-2025-83384f8a7825,10,14 (1),题干图乙及丙,ac-milliammeter-250,毫安表,90.0,683.369,501.71,755.419,1000,175,native_bitmap,,0c060c4f803701bb1bdf7972266d231a7d885a28afe9583dc04d60f6ed536294
+exam-2025-b8202b1d0bc1,9,13 (2),题干图c,milliammeter-30,毫安表,397.45,324.15,505.2,393.65,400,258,native_bitmap,,3f2002ee5c466ccbfb96bee453ad9ccc19f0035cedf678ca03bf7c5f6c099381
+exam-2024-239b72d2f2eb,9,16-II (2),题干图A及B,dc-multimeter-50ma,多用电表/电压表,96.65,79.05,497.9,236.54,1200,471,native_bitmap,,0eb203aa803cf664efb8dbbed0d12d0d335622f561cccd99373c0703a0ac6574
+exam-2026-b343bcbdf4b8,8,12 (2),题干图3,millivoltmeter-scale,毫伏表,89.0,78.0,228.0,142.0,,,native_pdf_clip,58,79552581c2dadb9718e88dd49845bdde1e99dbdefd8d2ee9ddb564521fa27384
+mock-2022-689d778235ae,2,8,选项A,beakers-round-flasks-water-bath,烧杯/圆底烧瓶/导气管,97.0,417.0,166.0,465.0,,,native_pdf_clip,80,d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903
+mock-2022-689d778235ae,2,8,选项B,gas-washing-bottle,洗气瓶/导气管,193.0,405.0,242.0,455.0,,,native_pdf_clip,27,d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903
+mock-2022-689d778235ae,2,8,选项C,test-tube-open,试管,271.0,419.0,292.0,474.0,,,native_pdf_clip,13,d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903

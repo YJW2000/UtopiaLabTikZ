@@ -1,0 +1,235 @@
+\documentclass[UTF8,10pt,a4paper]{ctexart}
+\usepackage[margin=18mm]{geometry}
+\usepackage{utopialabtikz}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\definecolor{clay}{HTML}{944E37}
+\definecolor{cream}{HTML}{FDFAF4}
+\pagecolor{cream}\pagestyle{fancy}\fancyhf{}
+\lhead{\small\color{clay}高中电表与实验器皿图鉴}\rhead{\small 乌托邦题库}\cfoot{\thepage}
+\setlength{\headheight}{14pt}\setlength{\parindent}{0pt}
+\newcommand{\instrument}[3]{\begin{minipage}[t][6.15cm][t]{.333\linewidth}\centering
+\parbox[c][4.36cm][c]{\linewidth}{\centering\begin{tikzpicture}[scale=1.22]\pic[#3] (sample) {lab/#2};\end{tikzpicture}}\par
+{\small\bfseries #1}\par{\scriptsize\ttfamily\detokenize{#2}}\end{minipage}}
+\begin{document}
+\section*{实验电表}
+\instrument{指针电流表}{ammeter}{/utopia lab/maximum=3,/utopia lab/divisions=30,/utopia lab/reading=1.8}%
+\instrument{指针电压表}{voltmeter}{/utopia lab/maximum=15,/utopia lab/divisions=30,/utopia lab/reading=4.5}%
+\instrument{指针毫安表}{milliammeter}{/utopia lab/maximum=50,/utopia lab/divisions=25,/utopia lab/reading=32}\par
+\instrument{指针微安表}{microammeter}{/utopia lab/maximum=100,/utopia lab/divisions=50,/utopia lab/reading=65}%
+\instrument{双量程电流表}{dual-ammeter}{/utopia lab/maximum=3,/utopia lab/secondary maximum=.6,/utopia lab/active range=secondary,/utopia lab/divisions=30,/utopia lab/reading=.42}%
+\instrument{双量程电压表}{dual-voltmeter}{/utopia lab/maximum=15,/utopia lab/secondary maximum=3,/utopia lab/active range=primary,/utopia lab/divisions=30,/utopia lab/reading=9}\par
+\instrument{中央零点检流计}{galvanometer}{/utopia lab/maximum=10,/utopia lab/reading=-3}%
+\instrument{指针多用电表}{multimeter}{/utopia lab/mode=OHM,/utopia lab/ohm center=20,/utopia lab/multiplier=10,/utopia lab/reading=200,/utopia lab/divisions=25,/utopia lab/maximum=50}%
+\instrument{红黑表笔}{probes}{}\par
+
+\par\clearpage
+\section*{电学测量与检测}
+\instrument{四盘电阻箱}{resistance-box}{/utopia lab/reading=2143}%
+\instrument{滑动变阻器}{rheostat}{}%
+\instrument{干电池}{dry-cell}{}\par
+\instrument{单刀开关实物示意}{switch}{}%
+\instrument{实验电极片}{electrode}{}%
+\instrument{示波器}{oscilloscope}{}\par
+\instrument{pH 计}{ph-meter}{/utopia lab/reading=7.20}%
+\instrument{分光光度计}{photometer}{/utopia lab/label={0.49}}%
+\instrument{电子天平}{electronic-balance}{/utopia lab/reading=12.40,/utopia lab/unit=g}\par
+
+\par\clearpage
+\section*{常用玻璃量器}
+\instrument{烧杯}{beaker}{/utopia lab/level=.55,/utopia lab/capacity={250 mL}}%
+\instrument{容量瓶}{volumetric-flask}{/utopia lab/level=1,/utopia lab/capacity={100 mL},/utopia lab/stopper=false}%
+\instrument{量筒}{graduated-cylinder}{/utopia lab/maximum=50,/utopia lab/divisions=25,/utopia lab/reading=24,/utopia lab/unit=mL}\par
+\instrument{酸式滴定管}{burette}{/utopia lab/maximum=50,/utopia lab/divisions=50,/utopia lab/reading=18,/utopia lab/unit=mL}%
+\instrument{碱式滴定管}{base-burette}{/utopia lab/maximum=50,/utopia lab/divisions=50,/utopia lab/reading=15}%
+\instrument{单标线移液管}{pipette}{}\par
+\instrument{滴定管局部读数}{burette-window}{/utopia lab/start=16,/utopia lab/span=2,/utopia lab/reading=16.73,/utopia lab/divisions=20,/utopia lab/unit=mL}%
+\instrument{量筒局部读数}{cylinder-window}{/utopia lab/start=20,/utopia lab/span=10,/utopia lab/reading=23.5,/utopia lab/divisions=10,/utopia lab/unit=mL}%
+\instrument{容量瓶定容读数窗}{meniscus}{/utopia lab/level=.5}\par
+
+\par\clearpage
+\section*{分离与传输}
+\instrument{梨形分液漏斗}{separatory-funnel}{/utopia lab/level=.83,/utopia lab/interface=.56,/utopia lab/tap=closed,/utopia lab/layers=2}%
+\instrument{玻璃漏斗}{funnel}{}%
+\instrument{长颈漏斗}{thistle-funnel}{}\par
+\instrument{双管洗气瓶}{wash-bottle}{}%
+\instrument{玻璃导气管}{delivery-tube}{}%
+\instrument{直形冷凝管}{condenser}{}\par
+\instrument{球形干燥管}{drying-tube}{}%
+\instrument{盐桥}{salt-bridge}{}%
+\instrument{U 形液柱压强计}{u-tube}{}\par
+
+\par\clearpage
+\section*{容器与取样}
+\instrument{试管}{test-tube}{}%
+\instrument{锥形瓶}{erlenmeyer}{}%
+\instrument{圆底烧瓶}{round-flask}{}\par
+\instrument{集气瓶与玻璃片}{gas-jar}{}%
+\instrument{细口试剂瓶}{stoppered-bottle}{/utopia lab/label=蒸馏水}%
+\instrument{表面皿}{watch-glass}{}\par
+\instrument{胶头滴管}{dropper}{}%
+\instrument{刻度注射器}{syringe}{/utopia lab/maximum=10,/utopia lab/divisions=20,/utopia lab/reading=4.5}%
+\instrument{可调移液器}{micropipette}{}\par
+
+\par\clearpage
+\section*{生物实验室仪器}
+\instrument{学生单目显微镜}{microscope}{}%
+\instrument{显微镜物镜与载玻片}{objective}{/utopia lab/gap=.7,/utopia lab/label={7 mm}}%
+\instrument{显微镜目镜}{eyepiece}{/utopia lab/label={10$\times$}}\par
+\instrument{载玻片与盖玻片}{slide}{}%
+\instrument{培养皿}{petri-dish}{}%
+\instrument{比色杯}{cuvette}{}\par
+\instrument{血细胞计数板}{counting-slide}{}%
+\instrument{恒温培养箱}{incubator}{/utopia lab/label={25}}%
+\instrument{台式离心机}{centrifuge}{}\par
+
+\par\clearpage
+\section*{加热、研磨与夹持}
+\instrument{酒精灯}{spirit-lamp}{}%
+\instrument{恒温水浴锅}{water-bath}{/utopia lab/label={37~$^\circ$C}}%
+\instrument{玻璃液柱温度计}{thermometer}{/utopia lab/maximum=100,/utopia lab/divisions=50,/utopia lab/reading=68}\par
+\instrument{带盖坩埚}{crucible}{}%
+\instrument{蒸发皿}{evaporating-dish}{}%
+\instrument{三脚架与陶土网}{tripod}{}\par
+\instrument{研钵与研杵}{mortar}{}%
+\instrument{铁架台与铁夹}{stand}{/utopia lab/level=.72}%
+\instrument{试管架}{rack}{}\par
+
+\par\clearpage
+\section*{实验附件}
+\instrument{玻璃棒}{glass-rod}{}%
+\instrument{镊子}{forceps}{}%
+\instrument{燃烧匙}{combustion-spoon}{}\par
+\instrument{双孔橡皮塞}{rubber-stopper}{}%
+\instrument{弹簧止水夹}{pinch-clamp}{}%
+
+\par\clearpage
+
+\section*{长度、力与时间测量}
+\instrument{刻度尺}{ruler}{/utopia lab/maximum=3,/utopia lab/divisions=3,/utopia lab/unit=cm}%
+\instrument{游标卡尺（十分度）}{vernier}{/utopia lab/reading=4.6}%
+\instrument{外径螺旋测微器}{micrometer}{/utopia lab/reading=4.37}\par
+\instrument{螺旋测微器读数窗}{micrometer-scale}{/utopia lab/reading=4.37}%
+\instrument{弹簧测力计}{spring-scale}{/utopia lab/reading=3.4,/utopia lab/maximum=5,/utopia lab/divisions=25,/utopia lab/unit=N}%
+\instrument{托盘天平}{balance}{}\par
+\instrument{单圈机械秒表}{stopwatch}{/utopia lab/maximum=60,/utopia lab/divisions=60,/utopia lab/reading=42,/utopia lab/unit=s}%
+
+\par
+\clearpage
+\section*{双缝干涉测量}
+\instrument{单缝片}{single-slit}{}%
+\instrument{双缝片}{double-slit}{}%
+\instrument{测微目镜视场}{fringe-eyepiece}{/utopia lab/divisions=7,/utopia lab/level=.43}\par
+\instrument{双缝干涉仪整机}{interference-bench}{}%
+
+\par
+\subsection*{用接收屏观察干涉条纹}
+\begin{tikzpicture}[scale=1.3]
+\pic[/utopia lab/receiver=screen,/utopia lab/filter position=.95,/utopia lab/single position=1.66,/utopia lab/double position=2.33,/utopia lab/receiver position=4.18] (bench) {lab/interference-bench};
+\foreach \key/\lab in {lamp/光源,filter/滤光片,single/单缝,double/双缝,receiver/接收屏}{\node[lab text,above] at ([yshift=9mm]bench-\key){\lab};}
+\draw[lab fine,|<->|] ([yshift=-10mm]bench-double)--([yshift=-10mm]bench-receiver) node[midway,below,lab text]{$L$};
+\end{tikzpicture}
+\par 可以单独移动光源、滤光片、单缝、双缝和接收端，各部件光轴保持等高。
+
+\clearpage
+\section*{同一表盘的三种读法}
+\newcommand{\multiread}[2]{\begin{minipage}[t]{.32\linewidth}\centering
+\begin{tikzpicture}\pic[#1] {lab/multimeter};\end{tikzpicture}\par #2\end{minipage}}
+\multiread{/utopia lab/mode=DCV,/utopia lab/maximum=10,/utopia lab/reading=6,/utopia lab/divisions=50}{直流电压 6 V}\hfill
+\multiread{/utopia lab/mode=ACV,/utopia lab/maximum=50,/utopia lab/reading=30,/utopia lab/divisions=50}{交流电压 30 V}\hfill
+\multiread{/utopia lab/mode=OHM,/utopia lab/ohm center=20,/utopia lab/multiplier=10,/utopia lab/reading=200}{欧姆挡 $20\times 10=200\,\Omega$}
+\par\vspace{6mm}欧姆挡左端为无穷大、右端为零。切换倍率时，外圈刻度数字乘以旋钮倍率得到电阻值；交流、直流电压示例均使用本图给定的线性量程。
+\section*{同一容量瓶的三次定容观察}
+\foreach \v/\word in {.94/未到刻线,1/凹液面最低处与刻线相切}{%
+\begin{minipage}{.46\linewidth}\centering\begin{tikzpicture}[scale=1.22]
+\pic[/utopia lab/level=\v,/utopia lab/stopper=false,/utopia lab/capacity={100 mL}] {lab/volumetric-flask};
+\end{tikzpicture}\par\word\end{minipage}}
+\par\vspace{4mm}
+\begin{tikzpicture}\pic[/utopia lab/level=.70] {lab/meniscus};\end{tikzpicture}
+\quad 液面高于刻线时的局部读数。
+\clearpage
+\section*{滴定与分液}
+\begin{minipage}[t]{.48\linewidth}\centering
+\begin{tikzpicture}\pic[yscale=1.48,/utopia lab/level=.91] at (-.69,0) {lab/stand};
+\pic (vessel) {lab/erlenmeyer};
+\pic[/utopia lab/maximum=50,/utopia lab/divisions=50,/utopia lab/reading=12] (tube) at (0,2.1) {lab/burette};
+\draw[lab fine,dashed] (tube-tip)--(vessel-mouth);\end{tikzpicture}\par 酸式滴定管与锥形瓶
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}\centering\begin{tikzpicture}
+\pic[/utopia lab/level=.25] (b) {lab/beaker};
+\pic[/utopia lab/level=.78,/utopia lab/interface=.60,/utopia lab/stopper=false,/utopia lab/tap=open] (f) at (0,1.85) {lab/separatory-funnel};
+\draw[lab fine,dashed] (f-tip)--(b-mouth);\end{tikzpicture}\par 分液漏斗与承接烧杯
+\end{minipage}
+
+\clearpage
+\section*{玻璃器皿的操作组合}
+\subsection*{转移溶液与定容}
+\begin{tikzpicture}
+\pic[/utopia lab/level=.55,/utopia lab/stopper=false] (v) {lab/volumetric-flask};
+\pic[rotate=25,/utopia lab/level=.38] (src) at (1.45,1.42) {lab/beaker};
+\draw[lab line] (-.03,1.36)--(.03,2.71);
+\draw[lab fine] (src-spout)--(.03,2.59);
+\end{tikzpicture}
+\quad
+\begin{tikzpicture}
+\pic[/utopia lab/level=1,/utopia lab/stopper=false] (vf) {lab/volumetric-flask};
+\pic[scale=.63] (drop) at (0,2.48) {lab/dropper};
+\draw[lab fine] (.10,1.72)--(.58,1.72) node[right,lab text]{刻线};
+\end{tikzpicture}
+\subsection*{过滤}
+\begin{tikzpicture}
+\pic[/utopia lab/level=.27] (collect) {lab/beaker};
+\pic (funnel) at (.57,1.24) {lab/funnel};
+\draw[lab fine] (.07,2.62)--(.57,2.05)--(1.07,2.62);
+\draw[lab line] (-.48,3.22)--(.29,2.22);
+\end{tikzpicture}
+\quad 玻璃棒引流，漏斗颈斜口贴承接烧杯内壁。
+\clearpage
+\section*{同量程的不同刻度}
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{v-3-15}{m}{2.4}\end{tikzpicture}\\
+0～3 V，15 格，0.2 V/格
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{v-3-30}{m}{2.4}\end{tikzpicture}\\
+0～3 V，30 格，0.1 V/格
+\end{minipage}
+\par\bigskip
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{ma-1-50}{m}{0.80}\end{tikzpicture}\\
+全国乙卷毫安表分度，0.02 mA/格
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{mv-100-50}{m}{50}\end{tikzpicture}\\
+湖南卷毫伏表分度，2 mV/格
+\end{minipage}
+\par\bigskip
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{dual-a-0p6-40-reverse}{m}{-.08}\end{tikzpicture}\\
+小量程接点，带负向刻度
+\end{minipage}\hfill
+\begin{minipage}{.48\linewidth}\centering
+\begin{tikzpicture}[scale=1.35]\UtopiaMeter{g-pm300-60}{m}{-120}\end{tikzpicture}\\
+中心零点，左偏 \(120\,\mu\mathrm A\)
+\end{minipage}
+\clearpage\section*{量程相同，格数可不同}
+\begin{center}
+\resizebox{.46\linewidth}{!}{\begin{tikzpicture}\UtopiaMeter{c65-ma-1-100}{m}{.8}\end{tikzpicture}}\\
+厂家 C65 规格示例，1 mA 挡，100 格，0.01 mA/格。\\[10pt]
+\resizebox{.46\linewidth}{!}{\begin{tikzpicture}\UtopiaMeter{triple-a-1p5-30}{m}{.9}\end{tikzpicture}}\\
+0.6、1.5、3 A 三量程，以中间量程读取 0.90 A。\\[10pt]
+\resizebox{.46\linewidth}{!}{\begin{tikzpicture}\UtopiaMeter{triple-v-6-30}{m}{2.4}\end{tikzpicture}}\\
+3、6、15 V 三量程，以中间量程读取 2.4 V。
+\end{center}
+三量程电流表、电压表的量程组合见配备标准。表壳、接线位置、标数与 30 格分度为教学示意。
+\clearpage\section*{多用电表的共用刻度}
+从外向内依次为非线性电阻弧、三组共用直流或高交流电压刻度、独立低交流电压弧。
+\begin{center}
+\resizebox{.50\linewidth}{!}{\begin{tikzpicture}\UtopiaMeter{mm-dcv-0p5-v}{m}{0.377}\end{tikzpicture}}\\[2pt]
+直流 0.5 V 挡，50 格，每格 0.01 V。图中指针指向 0.377 V。\\[12pt]
+\resizebox{.50\linewidth}{!}{\begin{tikzpicture}\UtopiaMeter{mm-ohm-x100}{m}{2000}\end{tikzpicture}}\\[2pt]
+电阻 \(\times100\) 挡，指针在中值 \(20\) 处，示数为 \(2000\,\Omega\)。
+\end{center}
+表壳、端子和低交流电压弧采用教学示意形状。电阻水平由题图确定时，可在预设后覆盖 \texttt{/utopia lab/ohm center} 更改半偏电阻。
+\IfFileExists{examples/meter-scales-table.tex}{\input{examples/meter-scales-table.tex}}{\input{meter-scales-table.tex}}
+\end{document}

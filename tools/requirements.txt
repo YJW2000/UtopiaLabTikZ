@@ -1,0 +1,6 @@
+numpy
+Pillow
+PyMuPDF
+fonttools
+requests
+beautifulsoup4

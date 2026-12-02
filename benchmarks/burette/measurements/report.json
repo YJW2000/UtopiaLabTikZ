@@ -1,0 +1,71 @@
+{
+  "status": "verified",
+  "pixel_pass": true,
+  "semantic_pass": true,
+  "reference_sha256": "15ca268a3ed3242cfd964a50965ac4059f3a0890cfbe311a7546f2604b05fee0",
+  "candidate_sha256": "ff1862b06b376a622a99c825a219ea6fba0f31c4a4061125a075176417c6afd1",
+  "dimensions": [
+    100,
+    680
+  ],
+  "regions": [
+    {
+      "name": "仪器前景",
+      "pixels": 23086,
+      "matching_pixels": 22802,
+      "fraction": 0.9876981720523261,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    },
+    {
+      "name": "零线及前五个分度",
+      "pixels": 1785,
+      "matching_pixels": 1777,
+      "fraction": 0.9955182072829132,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    },
+    {
+      "name": "30 mL 数字与刻线",
+      "pixels": 700,
+      "matching_pixels": 666,
+      "fraction": 0.9514285714285714,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    },
+    {
+      "name": "活塞、活塞柄和出液口",
+      "pixels": 7140,
+      "matching_pixels": 7120,
+      "fraction": 0.9971988795518207,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    },
+    {
+      "name": "全量程刻线及数字",
+      "pixels": 13930,
+      "matching_pixels": 13666,
+      "fraction": 0.9810480976310122,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    },
+    {
+      "name": "10 mL 与该段分度",
+      "pixels": 1295,
+      "matching_pixels": 1265,
+      "fraction": 0.9768339768339769,
+      "displaced_edge_pixels": 0,
+      "passed": true
+    }
+  ],
+  "semantic_checks": [
+    {
+      "passed": true,
+      "detail": "零刻度在上，数值向下递增，五十个等分和长短刻线与原图相符。"
+    },
+    {
+      "passed": true,
+      "detail": "活塞柄、转轴、出液管与玻璃管的连接、左右方位及着色已核对。"
+    }
+  ]
+}

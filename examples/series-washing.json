@@ -1,0 +1,49 @@
+{
+  "components": [
+    {
+      "name": "first",
+      "instrument": "wash-bottle",
+      "at": [
+        0,
+        0
+      ],
+      "options": {
+        "level": 0.46
+      }
+    },
+    {
+      "name": "second",
+      "instrument": "wash-bottle",
+      "at": [
+        3.9,
+        0
+      ],
+      "options": {
+        "level": 0.58
+      }
+    },
+    {
+      "name": "middle",
+      "instrument": "graduated-cylinder",
+      "at": [
+        1.95,
+        0
+      ],
+      "options": {
+        "maximum": 50,
+        "reading": 24,
+        "divisions": 10
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "first.outlet",
+      "to": "second.inlet",
+      "kind": "glass",
+      "depart": 0,
+      "arrive": 180,
+      "flow": true
+    }
+  ]
+}

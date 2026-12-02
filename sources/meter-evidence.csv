@@ -1,0 +1,16 @@
+source_kind,source_id_or_name,locator,figure,scale_type,active_range,unit,intervals,units_per_interval,printed_labels,terminal_evidence,notes
+exam,exam-2022-c7865bb3b21a,p2 Q23(3)b,ammeter-voltmeter,线性,3,V,30,0.1,0/1/2/3,图中未显示,独立单量程表盘
+exam,exam-2022-c7865bb3b21a,p2 Q23(3)c,ammeter-voltmeter,线性,1,mA,50,0.02,0/0.2/0.4/0.6/0.8/1.0,图中未显示,0.02 mA等于20 µA
+mock,mock-2022-bd7be5c201b1,p3 Q10 乙,milliammeter-5ma,线性,5,mA,50,0.1,0/1/2/3/4/5,乙图未显示,单弧毫安表；配图甲另画表笔
+exam,exam-2024-239b72d2f2eb,p9 Q16-II(2)B,dc-multimeter-50ma,线性多用表,50,mA,50,1,中央共用弧,图B未显示,从量程开关选择50 mA；所用资料解析读45.0 mA
+exam,exam-2025-83384f8a7825,p10 Q14(1)乙,ac-milliammeter-250,线性带交直流标记,250,mA,50,5,0/50/100/150/200/250,刻度裁图未显示,题干指定交流测量；指200 mA；原嵌图还含电路丙
+exam,exam-2025-b8202b1d0bc1,p9 Q13(2)c,milliammeter-30,线性,30,mA,30,1,0/10/20/30,图中未显示,红色指针为16 mA
+exam,exam-2026-b343bcbdf4b8,p8 Q12(2)图3,millivoltmeter-scale,线性,100,mV,50,2,0/20/40/60/80/100,图中未显示,2 mV等于0.002 V；指50 mV
+exam,exam-2025-267d7a85a224,p6 Q11(2)c,multimeter-dc-reading,直流共用线性弧,0.5,V,50,0.01,0–250/0–50/0–10,该图未显示,题定0.5 V挡；所用资料解析读0.377 V；印刷数字三行共用同50格
+exam,exam-2025-267d7a85a224,p6 Q11(2)c,multimeter-dc-reading,低压交流非线性弧,2.5,V,,,0/0.5/1/1.5/2/2.5,该图未显示,0至0.5弧长与0.5至1弧长不同
+exam,exam-2023-98727fdd3bf0,p2 Q9(2),multimeter-reading,欧姆反向非均匀弧,×1,Ω,,,左∞/右0,该图未显示,量程选择另见题干；全程单位每格不恒定
+product,C65 1.0级多量限（哈尔滨电表仪器厂）,1.0级多量限指标,厂商规格,直流线性,1,mA,100,0.01,未核对,未核对,0–1–2 mA 规格；非题图；10 µA/格；https://m.hi1718.com/product/2014418105155359.html
+product,C65 1.0级多量限（哈尔滨电表仪器厂）,1.0级多量限指标,厂商规格,直流线性,3,V,100,0.03,未核对,未核对,0–3–6 V 规格；非题图；https://m.hi1718.com/product/2014418105155359.html
+standard,JY/T 0654-2025,表2 30206000802,普通高中物理配置,双量程直流电压,3/15,V,,,未规定,未规定,等级2.5；同页另列3/6/15 V；https://jyj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt/202507/P020250721636776433218.pdf#page=118
+standard,JY/T 0654-2025,表2 30206000603,普通高中物理配置,双量程直流电流,0.6/3,A,,,未规定,未规定,等级2.5；同页另列0.6/1.5/3 A；https://jyj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt/202507/P020250721636776433218.pdf#page=119
+procurement,J01407 型,项目清单15008,产品采购技术条件,双量程直流电流,0.6/3,A,,,未规定,负/0.6A/3A,带负向小段；三个端子；https://xinyang.zfcg.henan.gov.cn/cmsweb81e27e/nas/webfile2024/jiaozuo/rootfiles/2024/07/09/a68b8b5e23a6420d9d8eff453b9d4c53.pdf#page=30

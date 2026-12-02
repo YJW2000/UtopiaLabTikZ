@@ -1,0 +1,32 @@
+﻿paper_id,page,block,question,section,figure,names
+exam-2022-d97839267443,2,6,9 (2),题干,battery-circuit,滑动变阻器/电流表/电压表/开关
+exam-2023-98727fdd3bf0,2,14,9 (2),题干,multimeter-reading,多用电表
+exam-2023-98727fdd3bf0,2,17,9 (2),题干,terminal-wiring,滑动变阻器/电流表/电压表/开关/电源
+exam-2024-28adbafab825,3,9,23,题干,multimeter-probes,多用电表
+exam-2022-c7865bb3b21a,2,14,23,题干,ammeter-voltmeter,毫安表/电压表
+mock-2021-4d5e9fc5485d,5,38,14,题干,syringe-collection,注射器/止水夹/试管/集气装置/导气管
+mock-2023-217e87201da4,8,16,19,题干,salt-bridge,U形管/电压表/电极/开关/盐桥
+exam-2022-191d459fddc2,2,34,5,选项B,separatory-funnel-and-beaker,分液漏斗/烧杯/铁架台
+exam-2024-ab615d5a723e,2,26,6,选项B,burette-erlenmeyer,滴定管/锥形瓶
+exam-2024-ab615d5a723e,2,27,6,选项C,volumetric-flask-transfer,容量瓶/烧杯/玻璃棒
+exam-2024-cf700ea5d3c9,2,26,6,选项B,beaker-test-paper,烧杯
+exam-2024-cf700ea5d3c9,2,25,6,选项A,burette-hand,滴定管
+exam-2024-cf700ea5d3c9,2,27,6,选项C,test-tube-heating,试管/试管夹/酒精灯
+exam-2024-cf700ea5d3c9,2,28,6,选项D,dropper-test-tube,胶头滴管/试管
+mock-2023-66ff8da15b10,2,40,6,题干,flask-beaker,烧瓶/烧杯/导气管/铁架台
+exam-2022-d97839267443,2,9,9 (1),题干,vernier-scale,十等分游标卡尺
+exam-2023-2ea3ef5c3d34,3,10,23,题干,micrometer-pendulum,螺旋测微器
+mock-2022-bd7be5c201b1,3,27,10,题干甲乙,milliammeter-5ma,毫安表
+mock-2022-da854da14b11,4,26,15 (1),题干图1,multimeter-resistance-scale,多用电表
+exam-2017-d13daa2cdbc3,8,16,23,题干,homebuilt-multimeter-scale,多用电表
+exam-2024-daa0b2ed2cbd,8,10,12 (1),题干图1与图2,multimeter-and-led,多用电表/表笔
+mock-2022-7437f11c677e,5,18,15 (1),题干,multimeter-times-ten,多用电表
+exam-2025-267d7a85a224,6,18,11 (2),题干图c,multimeter-dc-reading,多用电表
+mock-2020-b641844d2a99,4,14,16 (1),题干图12,vernier-caliper-sphere,游标卡尺
+mock-2020-b641844d2a99,5,1,16 (2),题干图13,stopwatch-dual-hand,机械秒表
+exam-2025-150ea1a6dfe3,7,16,15 (2),题干图1图2,double-slit-and-measuring-head,双缝干涉仪/测量头
+exam-2026-427fc09d2970,11,13,14-II (1),题干图1至3,multimeter-selector-scale,多用电表
+exam-2021-81c31c5be86f,6,16,16 (1),题干图1,multimeter-times-one,多用电表
+exam-2025-83384f8a7825,10,20,14 (1),题干图乙及丙,ac-milliammeter-250,毫安表
+exam-2025-b8202b1d0bc1,9,16,13 (2),题干图c,milliammeter-30,毫安表
+exam-2024-239b72d2f2eb,9,11,16-II (2),题干图A及B,dc-multimeter-50ma,多用电表/电压表

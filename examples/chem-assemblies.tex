@@ -1,0 +1,120 @@
+\documentclass[UTF8,a4paper,10pt]{ctexart}
+\usepackage[margin=18mm]{geometry}
+\usepackage{utopialabtikz,graphicx,fontspec,fancyhdr}
+\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{}
+\definecolor{clay}{HTML}{944E37}\definecolor{cream}{HTML}{FDFAF4}\pagecolor{cream}
+\pagestyle{fancy}\fancyhf{}\lhead{\color{clay}高中化学实验仪器}\rhead{UtopiaLabTikZ}\cfoot{\thepage}
+\setlength{\headheight}{15pt}\setlength{\parindent}{0pt}
+\begin{document}
+
+\subsection*{\color{clay}重力过滤}
+滤纸贴漏斗，玻璃棒末端靠在滤纸一侧，漏斗下端的斜口靠接收烧杯内壁。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic[/utopia lab/arm reach=1.08,/utopia lab/clamp height=2.25,/utopia lab/support height=2.63] (s) at (-.64,0) {lab/apparatus-support};
+\pic[/utopia lab/level=.21] (receiver) at (0,0) {lab/beaker};
+\pic (f) at (.51,1.35) {lab/funnel};
+\pic[scale=.85] (paper) at (.51,2.09) {lab/filter-paper-cone};
+\pic[rotate=37,scale=.72] (rod) at (.30,2.62) {lab/glass-rod};
+\pic[xscale=-.58,yscale=.58,rotate=50,/utopia lab/level=.40] (source) at (-1.61,3.20) {lab/beaker};
+\draw[lab fine] (source-spout) .. controls +(-.02,-.14) and +(-.12,.11) .. (rod-handle);
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily gravity-filtration}\par
+\subsection*{\color{clay}分液与承接}
+分液漏斗分层，下端沿承接杯内壁；液位、分界面和活塞均可改。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic[/utopia lab/support height=3.28,/utopia lab/clamp height=2.95,/utopia lab/arm reach=1.08,/utopia lab/grip half width=.38] (s) at (-.56,0) {lab/apparatus-support};
+\pic[/utopia lab/level=.20] (receiver) {lab/beaker};
+\pic[/utopia lab/layers=2,/utopia lab/level=.83,/utopia lab/interface=.53,/utopia lab/tap=open,/utopia lab/stopper=false] (sep) at (.54,1.35) {lab/separatory-funnel};
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily liquid-separation}\par
+\subsection*{\color{clay}引流转移与定容}
+两幅连续操作：沿玻璃棒向容量瓶转移；接近标线时改用滴管。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic[/utopia lab/stopper=false,/utopia lab/level=.35,/utopia lab/capacity={100 mL}] (v) {lab/volumetric-flask};
+\pic[rotate=16,scale=.69] (rod) at (.015,1.89) {lab/glass-rod};
+\pic[xscale=-.5,yscale=.5,rotate=42,/utopia lab/level=.35] (b) at (-1.24,2.34) {lab/beaker};
+\draw[lab fine] (b-spout) .. controls +(.10,-.035) and +(-.05,.04) .. (rod-handle);
+\pic[/utopia lab/stopper=false,/utopia lab/level=1,/utopia lab/capacity={100 mL}] (ready) at (2.30,0) {lab/volumetric-flask};
+\pic[scale=.6] (pip) at (2.30,2.58) {lab/dropper};
+\draw[lab fine] (2.30,2.43) circle[radius=.022];
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily volumetric-transfer}\par
+\clearpage
+\subsection*{\color{clay}滴定管与锥形瓶}
+滴定管竖直夹持，管尖位于锥形瓶口上方，术者可改读数及受液器。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic[/utopia lab/support height=4.35,/utopia lab/clamp height=3.40,/utopia lab/arm reach=1.05,/utopia lab/grip half width=.11] (s) at (-1.05,0) {lab/apparatus-support};
+\pic[/utopia lab/reading=12.4,/utopia lab/maximum=50,/utopia lab/divisions=50,/utopia lab/unit=mL] (tube) at (0,2.12) {lab/burette};
+\pic[/utopia lab/level=.34] (flask) at (0,0) {lab/erlenmeyer};
+\draw[lab fine] (0,1.73) circle[radius=.021];
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily acid-base-titration}\par
+\subsection*{\color{clay}蒸馏装置}
+温度计球部与支管入口等高，蒸气向冷凝管低端流动。冷却水从低位水嘴流入、高位水嘴流出。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic (heat) at (0,.67) {lab/heating-mantle};
+\pic (flask) at (0,1.12) {lab/distilling-flask};
+\pic[scale=.46,/utopia lab/reading=70,/utopia lab/maximum=100] (t) at (0,2.45) {lab/thermometer};
+\pic[/utopia lab/support height=2.40,/utopia lab/clamp height=1.70,/utopia lab/arm reach=.72,/utopia lab/grip half width=.24] (support) at (1.63,0) {lab/apparatus-support};
+\pic[rotate=65,xscale=-1] (c) at (3.35,1.07) {lab/condenser};
+\path[lab glass link,/utopia lab/depart=-24,/utopia lab/arrive=155,/utopia lab/depart length=.14,/utopia lab/arrive length=.14] (flask-side) to (c-outlet);
+\pic[scale=.62] (elbow) at (3.84,.25) {lab/takeoff-adapter};
+\path[lab glass link,/utopia lab/depart=-25,/utopia lab/arrive=154,/utopia lab/depart length=.015,/utopia lab/arrive length=.015] (c-inlet) to (elbow-in);
+\pic[scale=.48] (recv) at (4.06,-.49) {lab/erlenmeyer};
+\draw[lab water flow] ($(c-waterIn)+(.43,-.42)$) -- (c-waterIn);
+\draw[lab water flow] (c-waterOut) -- ++(-.32,.43);
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily simple-distillation}\par
+\subsection*{\color{clay}气体发生、洗涤、干燥与收集}
+洗气瓶长管进、短管出，干燥塔下进上出，末端用气袋收集。导管连接器口，可按题目调换顺序。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic (generator) {lab/kipp-generator};
+\pic[/utopia lab/level=.55] (wash) at (2.60,0) {lab/wash-bottle};
+\pic (dry) at (5.22,0) {lab/drying-tower};
+\pic (bag) at (7.78,0) {lab/gas-bag};
+\path[lab glass link,/utopia lab/depart=0,/utopia lab/arrive=180] (generator-out) to (wash-inlet);
+\path[lab glass link,/utopia lab/depart=0,/utopia lab/arrive=180] (wash-outlet) to (dry-in);
+\path[lab hose link,/utopia lab/depart=0,/utopia lab/arrive=90,/utopia lab/depart length=.46,/utopia lab/arrive length=1.03] (dry-out) to (bag-in);
+\draw[lab flow] (1.14,2.34)--(1.71,2.34);
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily gas-train}\par
+\clearpage
+\subsection*{\color{clay}布氏漏斗抽滤}
+滤纸平铺多孔板，漏斗柄插入抽滤瓶，支管经软管接负压入口。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic (f) at (0,0) {lab/filter-flask};
+\pic[scale=.82] (b) at (0,1.10) {lab/buchner-funnel};
+\draw[lab fine] ($(b-plate)+(-.32,.024)$)--($(b-plate)+(.32,.024)$);
+\pic[xscale=-1] (pump) at (3.04,.10) {lab/suction-pump};
+\path[lab hose link,/utopia lab/depart=18,/utopia lab/arrive=180] (f-side) to (pump-in);
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily vacuum-filtration}\par
+\subsection*{\color{clay}蒸发浓缩}
+蒸发皿置支撑上，玻璃棒伸入皿中；可独立移动热源和皿。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic (support) at (0,0) {lab/tripod};
+\pic[scale=.61] (burner) at (0,0) {lab/spirit-lamp};
+\pic (dish) at (0,1.21) {lab/evaporating-dish};
+\pic[rotate=-29,scale=.68] (rod) at (.03,1.32) {lab/glass-rod};
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily evaporation}\par
+\subsection*{\color{clay}烧杯水浴}
+试管浸入水浴液面，外侧由支架夹持，热源位于烧杯底部。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic (heat) {lab/hotplate-stirrer};
+\pic[/utopia lab/arm reach=1.08,/utopia lab/clamp height=2.40,/utopia lab/support height=2.70,/utopia lab/grip half width=.18] (s) at (-1.08,0) {lab/apparatus-support};
+\pic[/utopia lab/level=.75] (bath) at (0,.60) {lab/beaker};
+\pic[/utopia lab/level=.32] (sample) at (0,.94) {lab/test-tube};
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily water-bath}\par
+\clearpage
+\subsection*{\color{clay}双电极电解装置}
+两根导线从电源分别接到浸入溶液的两极。图中保留电源极性。\par
+\begin{center}\resizebox{!}{3.75cm}{\begin{tikzpicture}
+\pic[/utopia lab/level=.75] (cell) {lab/electrolysis-cell};
+\pic (supply) at (0,2.10) {lab/power-supply};
+\draw[lab line,rounded corners=2pt] (supply-minus)--++(-.66,0)|-($(cell-left)+(0,.22)$)--(cell-left);
+\draw[lab line,rounded corners=2pt] (supply-plus)--++(.70,0)|-($(cell-right)+(0,.22)$)--(cell-right);
+\end{tikzpicture}}\end{center}
+{\footnotesize\ttfamily electrolysis}\par
+\end{document}

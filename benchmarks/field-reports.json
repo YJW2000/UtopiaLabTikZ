@@ -1,0 +1,1018 @@
+[
+  {
+    "figure": "shandong-chemistry-2024-q6d",
+    "title": "2024 年山东省普通高中学业水平等级考试 化学 第 6 题 D",
+    "kind": "incorrect-operation",
+    "source": {
+      "url": "https://down.jiaoyuwu.com/m00/fc/8c/121657fffd94528459229516881a96ec.pdf",
+      "page": 3,
+      "sha256": "dae05007b8894da9dd1681aaac3a5640000d1379ee1e4e7328cf47db9c8f0d43",
+      "page_rect": [
+        0.0,
+        0.0,
+        595.2999877929688,
+        841.9000244140625
+      ],
+      "original_image_xref": 99,
+      "original_image_size": [
+        126,
+        289
+      ],
+      "crop_native_xyxy": [
+        0,
+        0,
+        126,
+        289
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      126,
+      289
+    ],
+    "original_sha256": "17db15a52d488bde2ef4f44ac205ecd59cf03187131bb701a672431ba04f1daa",
+    "rendered_sha256": "ee3a6608fe621d34644a6a878dbe0b6d1526663f6fad63086fc721f3ea27bc04",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 12473,
+        "matching_pixels": 3909,
+        "fraction": 0.31339693738475105,
+        "displaced_edge_pixels": 628,
+        "passed": false
+      },
+      {
+        "name": "管尖伸入试管",
+        "pixels": 1206,
+        "matching_pixels": 454,
+        "fraction": 0.37645107794361526,
+        "displaced_edge_pixels": 1,
+        "passed": false
+      },
+      {
+        "name": "液滴、液面与瓶底",
+        "pixels": 4448,
+        "matching_pixels": 1895,
+        "fraction": 0.4260341726618705,
+        "displaced_edge_pixels": 276,
+        "passed": false
+      },
+      {
+        "name": "手持胶头",
+        "pixels": 4923,
+        "matching_pixels": 582,
+        "fraction": 0.1182205971968312,
+        "displaced_edge_pixels": 350,
+        "passed": false
+      }
+    ],
+    "note": "手指的遮挡轮廓、扫描抗锯齿及玻璃明暗仍有差异。"
+  },
+  {
+    "figure": "luxian-biology-2025-q20",
+    "title": "泸县五中高 2024 级高一下期开学考试 生物第 20 题图 1",
+    "kind": "measurement",
+    "source": {
+      "url": "https://imgs.app.gaokaozhitongche.com/resource/pdf/paper/202504/20250423030814_i68KoL.pdf",
+      "page": 6,
+      "sha256": "b1dc51c4c15531f9d37df2a8449db642b0983e105649b1e9a2fe2cb6eba4a6df",
+      "page_rect": [
+        0.0,
+        0.0,
+        595.2755737304688,
+        841.8897705078125
+      ],
+      "original_image_xref": 14,
+      "original_image_size": [
+        2100,
+        2969
+      ],
+      "crop_native_xyxy": [
+        200,
+        385,
+        650,
+        710
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      450,
+      325
+    ],
+    "original_sha256": "5cf5434df627ffd859b09f6af3b9cbf0bf097e73be26c954c5ce4ff1d8aa417d",
+    "rendered_sha256": "86326e03a2bf133ad8353df71e6addfff2dc3fc666509fe86f5a6a18de48cc0a",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 30707,
+        "matching_pixels": 9560,
+        "fraction": 0.3113296642459374,
+        "displaced_edge_pixels": 3687,
+        "passed": false
+      },
+      {
+        "name": "左物镜与7 mm",
+        "pixels": 9457,
+        "matching_pixels": 2655,
+        "fraction": 0.28074442212118006,
+        "displaced_edge_pixels": 1039,
+        "passed": false
+      },
+      {
+        "name": "右物镜与0.5 mm",
+        "pixels": 10417,
+        "matching_pixels": 2788,
+        "fraction": 0.2676394355380628,
+        "displaced_edge_pixels": 1335,
+        "passed": false
+      },
+      {
+        "name": "载玻片与两箭头",
+        "pixels": 7158,
+        "matching_pixels": 2334,
+        "fraction": 0.32606873428331934,
+        "displaced_edge_pixels": 746,
+        "passed": false
+      }
+    ],
+    "note": "图中箭头尖端、汉字字体和扫描线条宽度仍有差异。"
+  },
+  {
+    "figure": "wenzhou-biology-2021-q29",
+    "title": "2021 年 5 月温州市普通高中选考适应性测试 生物第 29 题 I（4）",
+    "kind": "photograph",
+    "source": {
+      "url": "https://www.xswjt.com/chsys/ueditor/asp/upload/file/20210514/16209975704791624.pdf",
+      "page": 7,
+      "sha256": "16f970c4a313fc95ca9e3ad42560554cdd25e127b6c57d4f07e459df8d0866b4",
+      "page_rect": [
+        0.0,
+        0.0,
+        1200.0,
+        1698.0
+      ],
+      "original_image_xref": 55,
+      "original_image_size": [
+        1600,
+        2264
+      ],
+      "crop_native_xyxy": [
+        303,
+        1796,
+        525,
+        2148
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      222,
+      352
+    ],
+    "original_sha256": "95461e20cb13deaa19e83d97c025927961c1d655720ac79cb2cae5c3b2d443c5",
+    "rendered_sha256": "00f17d11eb1d4bbf87ed28d5c7980152457a25c4971eeb61c4a5ed1b0c298342",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 78144,
+        "matching_pixels": 32312,
+        "fraction": 0.4134930384930385,
+        "displaced_edge_pixels": 5952,
+        "passed": false
+      },
+      {
+        "name": "比色杯上缘和受光面",
+        "pixels": 13475,
+        "matching_pixels": 3497,
+        "fraction": 0.25951762523191096,
+        "displaced_edge_pixels": 1699,
+        "passed": false
+      },
+      {
+        "name": "杯体面A与B",
+        "pixels": 27547,
+        "matching_pixels": 14919,
+        "fraction": 0.5415834755145751,
+        "displaced_edge_pixels": 588,
+        "passed": false
+      },
+      {
+        "name": "底面C与阴影",
+        "pixels": 14850,
+        "matching_pixels": 4635,
+        "fraction": 0.31212121212121213,
+        "displaced_edge_pixels": 1587,
+        "passed": false
+      }
+    ],
+    "note": "侧壁反射、背景纹理、底部投影和透视边缘仍有差异。"
+  },
+  {
+    "figure": "guangdong-physics-2026-q12",
+    "title": "2026 广东物理第 12 题图 2",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2026-48cff7bc67c1",
+      "title": "2026广东",
+      "url": "https://github.com/qingshuo/China-Gaokao-Papers-Collection/blob/main/papers/2026/GD/%E7%89%A9%E7%90%86/2026%E5%B9%BF%E4%B8%9C.pdf",
+      "direct_url": "https://raw.githubusercontent.com/qingshuo/China-Gaokao-Papers-Collection/main/papers/2026/GD/%E7%89%A9%E7%90%86/2026%E5%B9%BF%E4%B8%9C.pdf",
+      "pdf_sha256": "caae1f2f7909027bf013e660dfea62d2b0c4f0716b1bf66f1103acb1a5f75614",
+      "pdf_page": 8,
+      "question": 12,
+      "crop_page_pt": [
+        215.0,
+        584.0,
+        379.0,
+        705.0
+      ],
+      "render_dpi": 144,
+      "original_native_format": "PDF vector geometry",
+      "native_paths": 106
+    },
+    "status": "verified",
+    "dimensions": [
+      328,
+      242
+    ],
+    "original_sha256": "dc8b84106cd8d42aa1a6efda8a1f0e4b8adf6f2fee5dad9143be4401682c828f",
+    "rendered_sha256": "42c5e42db7494b2b275a23c01ded12fcd73c4d51d10e0aa4ac1ef3280c7cf029",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 30223,
+        "matching_pixels": 29602,
+        "fraction": 0.9794527346722695,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "upper dials",
+        "pixels": 11244,
+        "matching_pixels": 11213,
+        "fraction": 0.9972429740305941,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "lower dials and multipliers",
+        "pixels": 12215,
+        "matching_pixels": 12178,
+        "fraction": 0.9969709373720835,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "PDF 原生三次 Bézier 路径及轮廓字形，144 dpi 灰度比对。"
+  },
+  {
+    "figure": "guizhou-physics-2026-dial",
+    "title": "2026 贵州物理第 12 题图（d）",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2026-6089612e335d",
+      "title": "2026贵州",
+      "url": "https://github.com/qingshuo/China-Gaokao-Papers-Collection/blob/main/papers/2026/GZ/%E7%89%A9%E7%90%86/2026%E8%B4%B5%E5%B7%9E.pdf",
+      "direct_url": "https://raw.githubusercontent.com/qingshuo/China-Gaokao-Papers-Collection/main/papers/2026/GZ/%E7%89%A9%E7%90%86/2026%E8%B4%B5%E5%B7%9E.pdf",
+      "pdf_sha256": "86cc46f777324fa131dcd33418081ffeffff121a092306f932d0b97529664756",
+      "pdf_page": 9,
+      "question": 12,
+      "crop_page_pt": [
+        246.0,
+        123.0,
+        347.0,
+        251.0
+      ],
+      "render_dpi": 144,
+      "original_native_format": "PDF vector geometry",
+      "native_paths": 67
+    },
+    "status": "verified",
+    "dimensions": [
+      202,
+      256
+    ],
+    "original_sha256": "4cd4b59ca2018e35c53544e801177149a0d33d40a672d4f4c7a37d1cbfb52521",
+    "rendered_sha256": "3e6456247c09253140ebd4ce06fd98780e730004c35cf529ffd64d0ee94cb296",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 22072,
+        "matching_pixels": 21994,
+        "fraction": 0.9964661109097499,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "four dials",
+        "pixels": 14501,
+        "matching_pixels": 14423,
+        "fraction": 0.9946210606165092,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "PDF 原生三次 Bézier 路径及轮廓字形，144 dpi 灰度比对。"
+  },
+  {
+    "figure": "hunan-2026-millivoltmeter",
+    "title": "2026 湖南物理第 12 题（2）毫伏表",
+    "kind": "line",
+    "source": {
+      "pdf_sha256": "79552581c2dadb9718e88dd49845bdde1e99dbdefd8d2ee9ddb564521fa27384",
+      "page": 8,
+      "box": [
+        89.0,
+        78.0,
+        228.0,
+        143.0
+      ],
+      "dpi": 144,
+      "native_paths": 58,
+      "paper_id": "exam-2026-b343bcbdf4b8",
+      "question": "12 (2)",
+      "url": "https://github.com/qingshuo/China-Gaokao-Papers-Collection/blob/main/papers/2026/HN/%E7%89%A9%E7%90%86/2026%E6%B9%96%E5%8D%97.pdf"
+    },
+    "status": "verified",
+    "dimensions": [
+      278,
+      130
+    ],
+    "original_sha256": "5de21c8ecb3015191b591e977c25046001d537651280b945c15faf9175a5a765",
+    "rendered_sha256": "210383f92138e708f490accb8fccde288930a185e278283b9ba99f1aff9715e8",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 5244,
+        "matching_pixels": 5212,
+        "fraction": 0.9938977879481312,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "全程刻度与弧线",
+        "pixels": 3936,
+        "matching_pixels": 3912,
+        "fraction": 0.9939024390243902,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "指针与相邻分度",
+        "pixels": 749,
+        "matching_pixels": 747,
+        "fraction": 0.9973297730307076,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "毫伏单位",
+        "pixels": 299,
+        "matching_pixels": 299,
+        "fraction": 1.0,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "左右数值和单位量程",
+        "pixels": 4469,
+        "matching_pixels": 4443,
+        "fraction": 0.994182143656299,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "0–100 mV，50 格，2 mV/格，指针位于 50 mV。"
+  },
+  {
+    "figure": "separatory-funnel-and-beaker",
+    "title": "2022 北京化学第 5 题 B，分液漏斗与烧杯",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2022-191d459fddc2",
+      "sha256": "5c833a9fe3e697a5703dbd4777a3bb6e290feba398a482b08a85acc7a49346e1",
+      "pdf_page": 2,
+      "question": "5",
+      "section": "选项B",
+      "bbox_pt": [
+        182.8000030517578,
+        59.67498779296875,
+        245.10000610351562,
+        151.91998291015625
+      ],
+      "page_url": "https://cdn.gaokzx.com/zixunzhan/202403/6dcd90b0-089a-4138-a8a8-9c876c83a080.pdf",
+      "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/6dcd90b0-089a-4138-a8a8-9c876c83a080.pdf"
+    },
+    "status": "unverified",
+    "dimensions": [
+      181,
+      268
+    ],
+    "original_sha256": "094f5f41ff261d71d5317d5e0592db390f881473cb739ccd3b54df71b892bfd3",
+    "rendered_sha256": "2b6edcffe8b1bd56048d1f04b737b1e179a0ef9b3bca7bb1b6420653ebe149d1",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 9354,
+        "matching_pixels": 5588,
+        "fraction": 0.5973914902715416,
+        "displaced_edge_pixels": 4,
+        "passed": false
+      },
+      {
+        "name": "分液漏斗瓶塞与口部",
+        "pixels": 446,
+        "matching_pixels": 198,
+        "fraction": 0.4439461883408072,
+        "displaced_edge_pixels": 2,
+        "passed": false
+      },
+      {
+        "name": "分界面与下层标线",
+        "pixels": 860,
+        "matching_pixels": 417,
+        "fraction": 0.4848837209302326,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "活塞与斜口导管",
+        "pixels": 1131,
+        "matching_pixels": 788,
+        "fraction": 0.6967285587975243,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "接收烧杯杯嘴",
+        "pixels": 115,
+        "matching_pixels": 67,
+        "fraction": 0.5826086956521739,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "CCl₄ 标注及引线",
+        "pixels": 1362,
+        "matching_pixels": 749,
+        "fraction": 0.5499265785609398,
+        "displaced_edge_pixels": 2,
+        "passed": false
+      }
+    ],
+    "note": "仍需复核的区域为仪器前景、分液漏斗瓶塞与口部、分界面与下层标线、活塞与斜口导管、接收烧杯杯嘴、CCl₄ 标注及引线。",
+    "alternative_contour_candidate": {
+      "status": "unverified",
+      "candidate_sha256": "dbc31a771789618e29be4805fe5bf0c22d18fed9483c77bcaca4e7bcffcbcebc",
+      "regions": [
+        {
+          "name": "仪器前景",
+          "pixels": 8874,
+          "matching_pixels": 8629,
+          "fraction": 0.9723912553527158,
+          "displaced_edge_pixels": 2,
+          "passed": true
+        },
+        {
+          "name": "分液漏斗瓶塞与口部",
+          "pixels": 418,
+          "matching_pixels": 394,
+          "fraction": 0.9425837320574163,
+          "displaced_edge_pixels": 1,
+          "passed": false
+        },
+        {
+          "name": "分界面与下层标线",
+          "pixels": 852,
+          "matching_pixels": 777,
+          "fraction": 0.9119718309859155,
+          "displaced_edge_pixels": 1,
+          "passed": false
+        },
+        {
+          "name": "活塞与斜口导管",
+          "pixels": 1106,
+          "matching_pixels": 1092,
+          "fraction": 0.9873417721518988,
+          "displaced_edge_pixels": 0,
+          "passed": true
+        },
+        {
+          "name": "接收烧杯杯嘴",
+          "pixels": 115,
+          "matching_pixels": 112,
+          "fraction": 0.9739130434782609,
+          "displaced_edge_pixels": 0,
+          "passed": true
+        },
+        {
+          "name": "CCl₄ 标注及引线",
+          "pixels": 1350,
+          "matching_pixels": 1275,
+          "fraction": 0.9444444444444444,
+          "displaced_edge_pixels": 0,
+          "passed": false
+        }
+      ]
+    }
+  },
+  {
+    "figure": "volumetric-flask-transfer",
+    "title": "2024 甘肃化学第 6 题 C，烧杯向容量瓶转移液体",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2024-ab615d5a723e",
+      "sha256": "b2bd2ca630c5a2e035447a0ef4e68af3b737c3ba1f71d417aeb55b86a55d565d",
+      "pdf_page": 2,
+      "question": "6",
+      "section": "选项C",
+      "bbox_pt": [
+        249.9250030517578,
+        448.0250244140625,
+        290.42498779296875,
+        546.2750244140625
+      ],
+      "page_url": "https://github.com/qingshuo/China-Gaokao-Papers-Collection/blob/main/papers/2024/GS/%E5%8C%96%E5%AD%A6/%E7%94%98%E8%82%83%E5%8C%96%E5%AD%A6-%E8%AF%95%E9%A2%98-p.pdf",
+      "file_url": "https://raw.githubusercontent.com/qingshuo/China-Gaokao-Papers-Collection/main/papers/2024/GS/%E5%8C%96%E5%AD%A6/%E7%94%98%E8%82%83%E5%8C%96%E5%AD%A6-%E8%AF%95%E9%A2%98-p.pdf"
+    },
+    "status": "unverified",
+    "dimensions": [
+      123,
+      300
+    ],
+    "original_sha256": "d779b8dd20c2a76fdd8732b20335f54e4b0e8c72b5a688e5cbba359e722cf48f",
+    "rendered_sha256": "2c2b0882fe61440dfc9bad9a953e21eb9cdb2a51fbf86fcea83b4d9f17a3e8e4",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 10637,
+        "matching_pixels": 5618,
+        "fraction": 0.5281564350850804,
+        "displaced_edge_pixels": 45,
+        "passed": false
+      },
+      {
+        "name": "倾斜烧杯、杯嘴与液面",
+        "pixels": 4905,
+        "matching_pixels": 2836,
+        "fraction": 0.5781855249745158,
+        "displaced_edge_pixels": 16,
+        "passed": false
+      },
+      {
+        "name": "容量瓶瓶口与斜置瓶塞",
+        "pixels": 1412,
+        "matching_pixels": 501,
+        "fraction": 0.3548158640226629,
+        "displaced_edge_pixels": 27,
+        "passed": false
+      },
+      {
+        "name": "玻璃棒相对蓝色刻度线的位置",
+        "pixels": 758,
+        "matching_pixels": 389,
+        "fraction": 0.5131926121372031,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "瓶底液面与标线",
+        "pixels": 1377,
+        "matching_pixels": 701,
+        "fraction": 0.5090777051561365,
+        "displaced_edge_pixels": 1,
+        "passed": false
+      }
+    ],
+    "note": "仍需复核的区域为仪器前景、倾斜烧杯、杯嘴与液面、容量瓶瓶口与斜置瓶塞、玻璃棒相对蓝色刻度线的位置、瓶底液面与标线。",
+    "alternative_contour_candidate": {
+      "status": "unverified",
+      "candidate_sha256": "4ac751fd2df73ccf616080610d504af66b48d963869677a394a6b835ae8b79c0",
+      "regions": [
+        {
+          "name": "仪器前景",
+          "pixels": 10512,
+          "matching_pixels": 6020,
+          "fraction": 0.5726788432267884,
+          "displaced_edge_pixels": 38,
+          "passed": false
+        },
+        {
+          "name": "倾斜烧杯、杯嘴与液面",
+          "pixels": 4826,
+          "matching_pixels": 3118,
+          "fraction": 0.646083713220058,
+          "displaced_edge_pixels": 11,
+          "passed": false
+        },
+        {
+          "name": "容量瓶瓶口与斜置瓶塞",
+          "pixels": 1412,
+          "matching_pixels": 504,
+          "fraction": 0.35694050991501414,
+          "displaced_edge_pixels": 27,
+          "passed": false
+        },
+        {
+          "name": "玻璃棒相对蓝色刻度线的位置",
+          "pixels": 758,
+          "matching_pixels": 388,
+          "fraction": 0.5118733509234829,
+          "displaced_edge_pixels": 0,
+          "passed": false
+        },
+        {
+          "name": "瓶底液面与标线",
+          "pixels": 1346,
+          "matching_pixels": 751,
+          "fraction": 0.5579494799405647,
+          "displaced_edge_pixels": 0,
+          "passed": false
+        }
+      ]
+    }
+  },
+  {
+    "figure": "beakers-round-flasks-water-bath",
+    "title": "2022 北京东城一模化学第 8 题 A，烧杯水浴与圆底烧瓶",
+    "kind": "line",
+    "source": {
+      "paper_id": "mock-2022-689d778235ae",
+      "sha256": "d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903",
+      "pdf_page": 2,
+      "question": "8",
+      "section": "选项A",
+      "bbox_pt": [
+        97.0,
+        417.0,
+        166.0,
+        465.0
+      ],
+      "page_url": "https://www.gaokzx.com/c/202203/59407.html",
+      "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/1cf3ef45-a8af-4dd8-b517-f2c9ae987bfa.pdf"
+    },
+    "status": "verified",
+    "dimensions": [
+      207,
+      144
+    ],
+    "original_sha256": "11a495dd08e5a63ee5c727f762cfff6a9fd4251f5fab69004cb5382042268bdf",
+    "rendered_sha256": "1b0f9c4a861d08b062e3f57bd306f8954ec76e598ce2f39ae0e6926eca7e997e",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 11531,
+        "matching_pixels": 11507,
+        "fraction": 0.9979186540629608,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "烧杯翻边与外水浴液面",
+        "pixels": 3420,
+        "matching_pixels": 3419,
+        "fraction": 0.9997076023391813,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "相连导管和两个瓶口",
+        "pixels": 2341,
+        "matching_pixels": 2339,
+        "fraction": 0.9991456642460487,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "浸入深度及左右瓶内液体",
+        "pixels": 6621,
+        "matching_pixels": 6599,
+        "fraction": 0.9966772390877511,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "已核对器皿轮廓、液面及题中结构。"
+  },
+  {
+    "figure": "gas-washing-bottle",
+    "title": "2022 北京东城一模化学第 8 题 B，洗气瓶",
+    "kind": "line",
+    "source": {
+      "paper_id": "mock-2022-689d778235ae",
+      "sha256": "d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903",
+      "pdf_page": 2,
+      "question": "8",
+      "section": "选项B",
+      "bbox_pt": [
+        193.0,
+        405.0,
+        242.0,
+        455.0
+      ],
+      "page_url": "https://www.gaokzx.com/c/202203/59407.html",
+      "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/1cf3ef45-a8af-4dd8-b517-f2c9ae987bfa.pdf"
+    },
+    "status": "unverified",
+    "dimensions": [
+      147,
+      150
+    ],
+    "original_sha256": "3d425ce5e31ed1c1cc14b099ca50ebff6f2259a9b6a5abf29aa8163552a1a079",
+    "rendered_sha256": "c1066c2fe34fbb7ab5e097e2d976e909936333b2478cc0b95aca65beb7bb22ac",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 5472,
+        "matching_pixels": 5333,
+        "fraction": 0.9745979532163743,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "长短气管及入口出口箭头",
+        "pixels": 2210,
+        "matching_pixels": 2209,
+        "fraction": 0.9995475113122172,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "长管浸入液面及末端",
+        "pixels": 2585,
+        "matching_pixels": 2447,
+        "fraction": 0.9466150870406189,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "塞子和瓶肩",
+        "pixels": 1712,
+        "matching_pixels": 1711,
+        "fraction": 0.9994158878504673,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "仍需复核的区域为长管浸入液面及末端。"
+  },
+  {
+    "figure": "test-tube-open",
+    "title": "2022 北京东城一模化学第 8 题 C，试管及液面",
+    "kind": "line",
+    "source": {
+      "paper_id": "mock-2022-689d778235ae",
+      "sha256": "d308fd0ca4d097625a49c838284cd0173ac14b98e750efaacd14cb38936df903",
+      "pdf_page": 2,
+      "question": "8",
+      "section": "选项C",
+      "bbox_pt": [
+        271.0,
+        419.0,
+        292.0,
+        474.0
+      ],
+      "page_url": "https://www.gaokzx.com/c/202203/59407.html",
+      "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/1cf3ef45-a8af-4dd8-b517-f2c9ae987bfa.pdf"
+    },
+    "status": "verified",
+    "dimensions": [
+      63,
+      165
+    ],
+    "original_sha256": "132c007376e81b93e904d86229de9d7e2ffa3e05d07c8880d80bbe856c59af02",
+    "rendered_sha256": "efcbb091aa0c635bf42f8de7c6d8cce7dbe633af95ce8532e9fa2538c89f46f0",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 1947,
+        "matching_pixels": 1929,
+        "fraction": 0.9907550077041603,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "开口与试管纵向轮廓",
+        "pixels": 995,
+        "matching_pixels": 995,
+        "fraction": 1.0,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      },
+      {
+        "name": "液面、管底及题注引线",
+        "pixels": 1049,
+        "matching_pixels": 1031,
+        "fraction": 0.982840800762631,
+        "displaced_edge_pixels": 0,
+        "passed": true
+      }
+    ],
+    "note": "已核对器皿轮廓、液面及题中结构。"
+  },
+  {
+    "figure": "national-2022-q23b-voltmeter",
+    "title": "2022 全国乙卷 23 题（3）电压表",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2022-c7865bb3b21a",
+      "sha256": "c88bcf87e1a6c7c996d7b7076c256fb4041d718ef5b4d6e0b9627f4d3e043da4",
+      "pdf_page": 2,
+      "question": "23",
+      "page_url": "https://press.ustc.edu.cn/2024/0927/c29310a655240/page.htm",
+      "file_url": "https://press.ustc.edu.cn/_upload/article/files/73/b7/3974723946caa26891605110b52e/df30b656-9b30-4bf6-9edd-741ac8aba928.zip",
+      "subcrop_px": [
+        0,
+        0,
+        352,
+        192
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      352,
+      192
+    ],
+    "original_sha256": "279a1a579519a9c3f485705d273cb69cb721caa6acb87a0905ed2d264df1659b",
+    "rendered_sha256": "8e42b93a34e47f1926cb0120c0caa9dca40995a9110ce08f86d1144145fb5445",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 13494,
+        "matching_pixels": 9463,
+        "fraction": 0.701274640580999,
+        "displaced_edge_pixels": 3,
+        "passed": false
+      },
+      {
+        "name": "30 小格及弧线",
+        "pixels": 2866,
+        "matching_pixels": 2052,
+        "fraction": 0.7159804605722261,
+        "displaced_edge_pixels": 2,
+        "passed": false
+      },
+      {
+        "name": "指针",
+        "pixels": 1328,
+        "matching_pixels": 939,
+        "fraction": 0.7070783132530121,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "电压单位",
+        "pixels": 202,
+        "matching_pixels": 147,
+        "fraction": 0.7277227722772277,
+        "displaced_edge_pixels": 0,
+        "passed": false
+      },
+      {
+        "name": "四个标数",
+        "pixels": 3235,
+        "matching_pixels": 2273,
+        "fraction": 0.7026275115919629,
+        "displaced_edge_pixels": 3,
+        "passed": false
+      }
+    ],
+    "note": "刻线与指针分别拟合；灰度及关键局部仍有误差。"
+  },
+  {
+    "figure": "national-2022-q23c-milliammeter",
+    "title": "2022 全国乙卷 23 题（3）毫安表",
+    "kind": "line",
+    "source": {
+      "paper_id": "exam-2022-c7865bb3b21a",
+      "sha256": "c88bcf87e1a6c7c996d7b7076c256fb4041d718ef5b4d6e0b9627f4d3e043da4",
+      "pdf_page": 2,
+      "question": "23",
+      "page_url": "https://press.ustc.edu.cn/2024/0927/c29310a655240/page.htm",
+      "file_url": "https://press.ustc.edu.cn/_upload/article/files/73/b7/3974723946caa26891605110b52e/df30b656-9b30-4bf6-9edd-741ac8aba928.zip",
+      "subcrop_px": [
+        365,
+        0,
+        734,
+        192
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      369,
+      192
+    ],
+    "original_sha256": "ea1112831de6189b6098771f55a70d9cdc86ff0452d4330c28e8abea0d145654",
+    "rendered_sha256": "7f1cafb0332e52a73d663c2b76c5caf2ef72f55ed0e42fe0f648a54b82e3c581",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 16789,
+        "matching_pixels": 11673,
+        "fraction": 0.6952766692477217,
+        "displaced_edge_pixels": 28,
+        "passed": false
+      },
+      {
+        "name": "50 小格及弧线",
+        "pixels": 4933,
+        "matching_pixels": 3591,
+        "fraction": 0.7279545915264545,
+        "displaced_edge_pixels": 2,
+        "passed": false
+      },
+      {
+        "name": "指针",
+        "pixels": 1292,
+        "matching_pixels": 925,
+        "fraction": 0.7159442724458205,
+        "displaced_edge_pixels": 2,
+        "passed": false
+      },
+      {
+        "name": "毫安单位",
+        "pixels": 506,
+        "matching_pixels": 317,
+        "fraction": 0.6264822134387352,
+        "displaced_edge_pixels": 15,
+        "passed": false
+      },
+      {
+        "name": "终点数字 1.0",
+        "pixels": 462,
+        "matching_pixels": 309,
+        "fraction": 0.6688311688311688,
+        "displaced_edge_pixels": 6,
+        "passed": false
+      }
+    ],
+    "note": "刻线与指针分别拟合；灰度及关键局部仍有误差。"
+  },
+  {
+    "figure": "beijing-2022-mock-q10-milliammeter",
+    "title": "2022 北京模拟第 10 题毫安表",
+    "kind": "line",
+    "source": {
+      "paper_id": "mock-2022-bd7be5c201b1",
+      "sha256": "1d757be816a0cfe922c51523cfcd988fad0015e25361c927da2493bd0945e704",
+      "pdf_page": 3,
+      "question": "10",
+      "page_url": "https://www.gaokzx.com/c/202203/59406.html",
+      "file_url": "https://cdn.gaokzx.com/zixunzhan/202403/8b454076-d3db-4007-b330-1bfd45d55450.pdf",
+      "subcrop_px": [
+        293,
+        147,
+        720,
+        384
+      ]
+    },
+    "status": "unverified",
+    "dimensions": [
+      427,
+      237
+    ],
+    "original_sha256": "6360ecc843072129ec31b7abdcee62e2e6bcea2a29fcd143ff1cd665aa10871d",
+    "rendered_sha256": "cd4ca5ba5c8655faef8ba5c4d4974beb19181c96310bdd872152c26676319d46",
+    "regions": [
+      {
+        "name": "仪器前景",
+        "pixels": 70318,
+        "matching_pixels": 52628,
+        "fraction": 0.7484285673653972,
+        "displaced_edge_pixels": 10017,
+        "passed": false
+      },
+      {
+        "name": "50 小格及弧线",
+        "pixels": 34786,
+        "matching_pixels": 24829,
+        "fraction": 0.7137641579945955,
+        "displaced_edge_pixels": 4561,
+        "passed": false
+      },
+      {
+        "name": "指针",
+        "pixels": 5037,
+        "matching_pixels": 3527,
+        "fraction": 0.7002183839587056,
+        "displaced_edge_pixels": 395,
+        "passed": false
+      },
+      {
+        "name": "毫安单位",
+        "pixels": 1081,
+        "matching_pixels": 736,
+        "fraction": 0.6808510638297872,
+        "displaced_edge_pixels": 55,
+        "passed": false
+      },
+      {
+        "name": "5 mA 终点",
+        "pixels": 499,
+        "matching_pixels": 336,
+        "fraction": 0.6733466933867736,
+        "displaced_edge_pixels": 101,
+        "passed": false
+      }
+    ],
+    "note": "刻线与指针分别拟合；灰度及关键局部仍有误差。"
+  }
+]

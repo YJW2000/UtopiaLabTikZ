@@ -1,0 +1,143 @@
+\documentclass[border=0pt]{standalone}
+\usepackage{tikz,fontspec}
+% Editable numeral outlines, derived from the original scale lettering.
+\tikzset{pics/burette digit 0/.style={code={
+\fill (2.503406,0.120516)
+ ..controls (2.086687,0.120516) and (1.723594,-0.006000)..(1.414125,-0.259031)
+ ..controls (1.104750,-0.512063) and (0.866016,-0.894094)..(0.697922,-1.405125)
+ ..controls (0.529922,-1.916156) and (0.445922,-2.555672)..(0.445922,-3.323672)
+ ..controls (0.445922,-4.088016) and (0.529922,-4.720594)..(0.697922,-5.221407)
+ ..controls (0.866016,-5.722219) and (1.104750,-6.096797)..(1.414125,-6.345140)
+ ..controls (1.723594,-6.593485) and (2.086687,-6.717657)..(2.503406,-6.717657)
+ ..controls (2.922563,-6.717657) and (3.284437,-6.592875)..(3.589031,-6.343312)
+ ..controls (3.893625,-6.093844) and (4.130250,-5.719266)..(4.298906,-5.219578)
+ ..controls (4.467656,-4.719984) and (4.552031,-4.088016)..(4.552031,-3.323672)
+ ..controls (4.552031,-2.555672) and (4.467656,-1.916156)..(4.298906,-1.405125)
+ ..controls (4.130250,-0.894094) and (3.893625,-0.512063)..(3.589031,-0.259031)
+ ..controls (3.284437,-0.006000) and (2.922563,0.120516)..(2.503406,0.120516)
+ --cycle
+ (2.503406,-0.545063)
+ ..controls (2.753250,-0.545063) and (2.972860,-0.642234)..(3.162235,-0.836578)
+ ..controls (3.351703,-1.030922) and (3.498563,-1.332750)..(3.602812,-1.742062)
+ ..controls (3.707063,-2.151469) and (3.759187,-2.678672)..(3.759187,-3.323672)
+ ..controls (3.759187,-3.964922) and (3.707063,-4.487531)..(3.602812,-4.891500)
+ ..controls (3.498563,-5.295562) and (3.351703,-5.592094)..(3.162235,-5.781094)
+ ..controls (2.972860,-5.970094) and (2.753250,-6.064594)..(2.503406,-6.064594)
+ ..controls (2.255906,-6.064594) and (2.036859,-5.970094)..(1.846266,-5.781094)
+ ..controls (1.655766,-5.592094) and (1.506844,-5.295562)..(1.399500,-4.891500)
+ ..controls (1.292250,-4.487531) and (1.238625,-3.964922)..(1.238625,-3.323672)
+ ..controls (1.238625,-2.678672) and (1.292250,-2.151469)..(1.399500,-1.742062)
+ ..controls (1.506844,-1.332750) and (1.655766,-1.030922)..(1.846266,-0.836578)
+ ..controls (2.036859,-0.642234) and (2.255906,-0.545063)..(2.503406,-0.545063)
+ --cycle;
+}}}
+\tikzset{pics/burette digit 1/.style={code={
+\fill (0.795375,0.000000)
+ --(0.795375,-0.686672)
+ --(2.266734,-0.686672)
+ --(2.266734,-5.602640)
+ --(1.088578,-5.602640)
+ --(1.088578,-6.131390)
+ ..controls (1.382766,-6.182766) and (1.639969,-6.247312)..(1.860187,-6.325032)
+ ..controls (2.080406,-6.402750) and (2.278219,-6.494625)..(2.453625,-6.600657)
+ --(3.083625,-6.600657)
+ --(3.083625,-0.686672)
+ --(4.410422,-0.686672)
+ --(4.410422,0.000000)
+ --(0.795375,0.000000)
+ --cycle;
+}}}
+
+\newfontfamily\BuretteDigits{TeX Gyre Heros}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=-1bp,line join=miter,line cap=butt]
+\path[use as bounding box] (0,0) rectangle (100,680);
+\definecolor{leftglass}{RGB}{154,164,255}
+\definecolor{midglass}{RGB}{206,255,251}
+\definecolor{rightglass}{RGB}{160,158,255}
+\definecolor{tapblue}{HTML}{cfd5ee}
+\definecolor{stemgrey}{HTML}{efefef}
+% Glass tube, followed by 51 individually editable scale graduations.
+\begin{scope}
+\clip (32.26356,480.97182) --(32.26356,456.98857) ..controls (30.33675,455.76052) and (28.1937,456.13126)..(28.22053,448.38176) --(28.22053,22.36979) ..controls (24.28287,20.55572) and (23.32399,15.84264)..(28.29629,15.99332) --(59.02254,16.20008) ..controls (63.84859,15.84264) and (62.8897,20.55572)..(58.95205,22.36979) --(58.95205,448.38176) ..controls (58.97888,456.13126) and (56.83583,455.76052)..(54.90901,456.98857) --(54.90901,480.97182);
+\shade[left color=leftglass,right color=rightglass,middle color=midglass] (24.15902,0) rectangle (63.03495,680);
+\end{scope}
+\draw[line width=1.5bp,line cap=butt,line join=miter] (32.26356,480.97182) --(32.26356,456.98857) ..controls (30.33675,455.76052) and (28.1937,456.13126)..(28.22053,448.38176) --(28.22053,22.36979) ..controls (24.28287,20.55572) and (23.32399,15.84264)..(28.29629,15.99332) --(59.02254,16.20008) ..controls (63.84859,15.84264) and (62.8897,20.55572)..(58.95205,22.36979) --(58.95205,448.38176) ..controls (58.97888,456.13126) and (56.83583,455.76052)..(54.90901,456.98857) --(54.90901,480.97182);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.65231,57.87033) --(58.80139,57.87033);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,65.36217) --(39.30631,65.36217);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,72.85402) --(39.30631,72.85402);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,80.34586) --(39.30631,80.34586);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,87.83769) --(39.30631,87.83769);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.83238,95.32954) --(49.20301,95.32954);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,103.56562) --(39.30631,103.56562);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,111.05746) --(39.30631,111.05746);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,118.5493) --(39.30631,118.5493);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,126.04114) --(39.30631,126.04114);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (29.26753,133.53298) --(58.5024,133.53298);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,141.40172) --(39.30631,141.40172);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,148.89356) --(39.30631,148.89356);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,156.3854) --(39.30631,156.3854);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,163.87724) --(39.30631,163.87724);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.83238,171.36908) --(49.20301,171.36908);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,179.60516) --(39.30631,179.60516);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,187.097) --(39.30631,187.097);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,194.58884) --(39.30631,194.58884);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,202.08068) --(39.30631,202.08068);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (29.28395,209.57252) --(58.85331,209.57252);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,217.62493) --(39.30631,217.62493);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,225.11677) --(39.30631,225.11677);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,232.60861) --(39.30631,232.60861);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,240.10045) --(39.30631,240.10045);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.83238,247.59229) --(49.20301,247.59229);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,255.82837) --(39.30631,255.82837);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,263.32021) --(39.30631,263.32021);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,270.81205) --(39.30631,270.81205);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,278.30389) --(39.30631,278.30389);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (29.26753,285.79573) --(58.5024,285.79573);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,293.84814) --(39.30631,293.84814);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,301.33998) --(39.30631,301.33998);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,308.83182) --(39.30631,308.83182);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,316.32366) --(39.30631,316.32366);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.83238,323.8155) --(49.20301,323.8155);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,331.3169) --(39.30631,331.3169);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,338.80874) --(39.30631,338.80874);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,346.30058) --(39.30631,346.30058);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,353.79242) --(39.30631,353.79242);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (29.28532,361.28426) --(58.4846,361.28426);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,369.70401) --(39.30631,369.70401);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,377.19585) --(39.30631,377.19585);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,384.68769) --(39.30631,384.68769);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,392.17953) --(39.30631,392.17953);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.83238,399.67137) --(49.20301,399.67137);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,407.54011) --(39.30631,407.54011);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,415.03195) --(39.30631,415.03195);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,422.52379) --(39.30631,422.52379);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (28.02645,430.01563) --(39.30631,430.01563);
+\draw[line width=1.5bp,line cap=butt,line join=miter] (29.26753,437.50747) --(58.5024,437.50747);
+% Number labels in millilitres, anchored at the original baselines.
+\node[anchor=base west,inner sep=0pt,outer sep=0pt,font={\BuretteDigits\fontsize{9bp}{9bp}\selectfont}] at (45.99633,54.22695){0};
+\pic at (45.99633,129.65793){burette digit 1};
+\pic at (50.99133,129.65793){burette digit 0};
+\node[anchor=base west,inner sep=0pt,outer sep=0pt,font={\BuretteDigits\fontsize{9bp}{9bp}\selectfont}] at (45.36067,205.51268){20};
+\node[anchor=base west,inner sep=0pt,outer sep=0pt,font={\BuretteDigits\fontsize{9bp}{9bp}\selectfont}] at (45.57256,281.36743){30};
+\node[anchor=base west,inner sep=0pt,outer sep=0pt,font={\BuretteDigits\fontsize{9bp}{9bp}\selectfont}] at (45.57256,357.43405){40};
+\node[anchor=base west,inner sep=0pt,outer sep=0pt,font={\BuretteDigits\fontsize{9bp}{9bp}\selectfont}] at (45.57256,433.50067){50};
+% Outlet tube, stopcock spindle, handle and seals.
+\begin{scope}
+\clip (52.28476,543.86164) --(52.28476,636.76673) ..controls (52.05658,645.23321) and (50.95942,655.76737)..(48.25887,668.66415) --(40.25887,668.66415) ..controls (37.55833,655.76737) and (36.46116,645.23321)..(36.23299,636.76673) --(36.23299,543.86164);
+\shade[left color=leftglass,right color=rightglass,middle color=midglass] (35.48299,0) rectangle (53.03476,680);
+\end{scope}
+\draw[line width=1.5bp,line cap=butt,line join=miter] (52.28476,543.86164) --(52.28476,636.76673) ..controls (52.05658,645.23321) and (50.95942,655.76737)..(48.25887,668.66415) --(40.25887,668.66415) ..controls (37.55833,655.76737) and (36.46116,645.23321)..(36.23299,636.76673) --(36.23299,543.86164);
+\begin{scope}[transparency group,opacity=0.56]
+\draw[line width=1bp,line cap=round,line join=miter,fill=stemgrey,fill opacity=1] (41.79382,545.40839) rectangle (46.93767,668.82357);
+\end{scope}
+\draw[line width=1.5bp,line cap=butt,line join=miter,fill=tapblue,fill opacity=0.91257] (53.4073,526.19288) --(82.56082,526.19288) ..controls (90.14316,526.49829) and (89.98907,520.76927)..(89.91045,517.12834) ..controls (89.83184,513.48741) and (89.83184,513.84554)..(89.91045,510.20461) ..controls (89.98907,506.56368) and (90.14316,500.83466)..(82.56082,501.14007) --(53.4073,501.14007);
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (34.20219,477.37625)--(53.99335,477.37625) arc[start angle=-90,end angle=0,x radius=5.78363,y radius=5.78363]--(59.77698,483.842) arc[start angle=0,end angle=90,x radius=5.78363,y radius=5.78363]--(34.20219,489.62563) arc[start angle=90,end angle=180,x radius=5.78363,y radius=5.78363]--(28.41856,483.15988) arc[start angle=180,end angle=270,x radius=5.78363,y radius=5.78363]--cycle;
+\draw[line width=1.5bp,line cap=butt,line join=miter,fill=tapblue,fill opacity=0.91257] (54.16727,489.84574) --(54.16727,523.19144) ..controls (53.97796,531.21031) and (53.42538,538.86591)..(51.85872,545.50742) --(36.16727,545.50742) ..controls (34.6006,538.86591) and (34.04803,531.21031)..(33.85872,523.19144) --(33.85872,489.84574);
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (72.00626,474.32153)--(74.91509,474.32153) arc[start angle=-90,end angle=0,x radius=5.78363,y radius=1.92574]--(80.69872,552.44702) arc[start angle=0,end angle=90,x radius=5.78363,y radius=1.92574]--(72.00626,554.37276) arc[start angle=90,end angle=180,x radius=5.78363,y radius=1.92574]--(66.22263,476.24727) arc[start angle=180,end angle=270,x radius=5.78363,y radius=1.92574]--cycle;
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (73.46067,479.7869)--(73.46068,479.7869) arc[start angle=-90,end angle=0,x radius=5.3046,y radius=1.92574]--(78.76528,546.98171) arc[start angle=0,end angle=90,x radius=5.3046,y radius=1.92574]--(73.46067,548.90744) arc[start angle=90,end angle=180,x radius=5.3046,y radius=1.92574]--(68.15608,481.71264) arc[start angle=180,end angle=270,x radius=5.3046,y radius=1.92574]--cycle;
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (13.44643,506.23221)--(29.21674,506.23221) arc[start angle=-90,end angle=0,x radius=2.05578,y radius=5.16232]--(31.27252,516.6026) arc[start angle=0,end angle=90,x radius=2.05578,y radius=5.16232]--(13.44643,521.76491) arc[start angle=90,end angle=180,x radius=2.05578,y radius=5.16232]--(11.39065,511.39453) arc[start angle=180,end angle=270,x radius=2.05578,y radius=5.16232]--cycle;
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (20.88921,495.21848)--(23.79804,495.21848) arc[start angle=-90,end angle=0,x radius=5.78363,y radius=3.53319]--(29.58166,527.69227) arc[start angle=0,end angle=90,x radius=5.78363,y radius=3.53319]--(20.88921,531.22546) arc[start angle=90,end angle=180,x radius=5.78363,y radius=3.53319]--(15.10558,498.75167) arc[start angle=180,end angle=270,x radius=5.78363,y radius=3.53319]--cycle;
+\draw[line width=1.5bp,line cap=round,line join=miter,fill=tapblue,fill opacity=0.91257] (16.13876,504.36829)--(30.87356,504.36829) arc[start angle=-90,end angle=0,x radius=2.05578,y radius=2.05578]--(32.92934,521.57307) arc[start angle=0,end angle=90,x radius=2.05578,y radius=2.05578]--(16.13876,523.62884) arc[start angle=90,end angle=180,x radius=2.05578,y radius=2.05578]--(14.08299,506.42407) arc[start angle=180,end angle=270,x radius=2.05578,y radius=2.05578]--cycle;
+\end{tikzpicture}
+\end{document}
