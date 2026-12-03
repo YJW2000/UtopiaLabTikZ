@@ -30,8 +30,10 @@ def meter_search(term="", unit=None, maximum=None, divisions=None):
             and needle in " ".join(str(row.get(k, "")) for k in ("id", "name", "instrument", "mode", "unit", "evidence")).casefold()]
 
 
-def biology_evidence(kind, term):
+def figure_evidence(kind, term, subject):
     filename = "biology-paper-selection.json" if kind == "papers" else "biology-figures.json"
+    if subject in {"physics", "chemistry"}:
+        filename = f"{subject}-instrument-review.json"
     source = json.loads((ROOT / "sources" / filename).read_text(encoding="utf-8"))
     query = term.casefold().split()
     return [item for item in source[kind]
@@ -46,7 +48,7 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--meters", action="store_true", help="检索电表量程和分度目录")
     mode.add_argument("--papers", action="store_true", help="按地区或卷名检索生物真题与模拟卷")
-    mode.add_argument("--figures", action="store_true", help="检索生物题图来源、子图核对与图元")
+    mode.add_argument("--figures", action="store_true", help="按学科检索题图来源、逐图核对与图元")
     parser.add_argument("--unit", help="区分 A、mA、V 和 mV")
     parser.add_argument("--max", type=float, dest="maximum", help="满量程标值")
     parser.add_argument("--divisions", type=int, help="刻度格数")
@@ -54,9 +56,9 @@ if __name__ == "__main__":
     meter_mode = args.meters or any(v is not None for v in (args.unit, args.maximum, args.divisions))
     evidence = "papers" if args.papers else "figures" if args.figures else None
     if evidence:
-        if meter_mode or args.subject not in (None, "biology"):
-            parser.error("生物卷源检索请使用 --papers 或 --figures，可指定 --subject biology。")
-        found = biology_evidence(evidence, args.term)
+        if meter_mode or args.subject == "math" or (args.papers and args.subject not in (None, "biology")):
+            parser.error("物理、化学题图可用 --figures，生物卷源可用 --papers 或 --figures。")
+        found = figure_evidence(evidence, args.term, args.subject)
     elif meter_mode:
         found = meter_search(args.term, args.unit, args.maximum, args.divisions)
     else:
@@ -66,6 +68,9 @@ if __name__ == "__main__":
     elif args.papers:
         for item in found:
             print(f"{item['title']}    {item['source_url']}")
+    elif args.figures and args.subject in ("chemistry", "physics"):
+        for item in found:
+            print(f"{item['title']}  {item['id']}    {item['source_url']}")
     elif args.figures:
         for item in found:
             print(f"{item['exam']}  第{item['question']}题  {item['id']}    {item['visual_source']}")

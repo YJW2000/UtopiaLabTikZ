@@ -1,0 +1,21 @@
+\documentclass[UTF8,10pt,a4paper]{ctexart}
+\usepackage[margin=17mm]{geometry}
+\usepackage{utopialabtikz,graphicx,adjustbox,fontspec}
+\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{}
+\definecolor{clay}{HTML}{88442E}\pagestyle{empty}\setlength{\parindent}{0pt}
+\newcommand{\device}[4]{\begin{minipage}[c]{#1}\centering
+ \begin{adjustbox}{width=#2,max totalheight=50mm}
+ \begin{tikzpicture}\pic {lab/#3};\end{tikzpicture}\end{adjustbox}\par\vspace{1mm}
+ {\small #4}\par{\fontsize{7.5}{9}\selectfont\ttfamily #3}\end{minipage}}
+\begin{document}
+{\Large\bfseries\color{clay}测量仪器与电阻箱}\par\vspace{5mm}
+\device{.53\linewidth}{87mm}{micrometer-front-school}{螺旋测微器整机}\hfill
+\device{.42\linewidth}{56mm}{micrometer-window-school}{螺旋测微器读数窗}
+\par\vspace{5mm}
+\device{\linewidth}{157mm}{vernier-front-school}{游标卡尺整机}
+\par\vspace{4mm}
+\device{\linewidth}{76mm}{ruler-wood-block-school}{毫米刻度尺测木块}
+\par\vspace{5mm}
+\device{.43\linewidth}{48mm}{resistance-drum-box}{固定标尖，转动数字盘}\hfill
+\device{.53\linewidth}{78mm}{resistance-pointer-box}{固定数字，转动指针}
+\end{document}

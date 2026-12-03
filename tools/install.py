@@ -24,7 +24,9 @@ def install_skill(parent):
     for file in (ROOT / "catalog").glob("*.json"):
         shutil.copyfile(file, target / "catalog" / file.name)
     (target / "sources").mkdir(exist_ok=True)
-    for source in (ROOT / "sources").glob("biology-*.json"):
+    sources = ROOT / "sources"
+    for source in [*sources.glob("biology-*.json"), *sources.glob("*-instrument-review.json"),
+                   *sources.glob("*-reference-profiles.json")]:
         shutil.copyfile(source, target / "sources" / source.name)
     (target / "tools").mkdir(exist_ok=True)
     for name in ("catalog.py", "compare.py", "assemble.py", "clarify_crop.py"):

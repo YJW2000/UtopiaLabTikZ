@@ -1,0 +1,53 @@
+\documentclass[UTF8,10pt,a4paper]{ctexart}
+\usepackage[margin=16mm]{geometry}
+\usepackage{utopialabtikz,graphicx,adjustbox,fontspec}
+\IfFontExistsTF{Source Han Serif SC}{\setCJKmainfont{Source Han Serif SC}}{}
+\definecolor{clay}{HTML}{88442E}\pagestyle{empty}\setlength{\parindent}{0pt}
+\newcommand{\sample}[3]{\begin{minipage}[c][4.95cm][c]{.32\linewidth}\centering\parbox[c][3.62cm][c]{\linewidth}{\centering\begin{adjustbox}{max totalsize={.98\linewidth}{3.42cm}}\begin{tikzpicture}#3\end{tikzpicture}\end{adjustbox}}\par{\small #1}\par{\ttfamily\fontsize{6.3}{7.5}\selectfont #2}\end{minipage}}
+\begin{document}
+{\Large\bfseries\color{clay}洗气、干燥与冷凝}\par\vspace{2mm}
+\sample{玻璃洗瓶}{glass-wash-bottle}{\pic (device) {lab/glass-wash-bottle};}\hfill
+\sample{试管式洗气管}{straight-wash-tube}{\pic (device) {lab/straight-wash-tube};}\hfill
+\sample{筒式洗气瓶}{cylinder-wash-bottle}{\pic (device) {lab/cylinder-wash-bottle};}\par
+\sample{具座洗气瓶}{footed-wash-bottle}{\pic (device) {lab/footed-wash-bottle};}\hfill
+\sample{装填式球形干燥管}{desiccant-bulb-packed}{\pic (device) {lab/desiccant-bulb-packed};}\hfill
+\sample{空球形干燥管}{desiccant-bulb-empty}{\pic (device) {lab/desiccant-bulb-empty};}\par
+\sample{干燥器带多孔瓷板}{stoppered-desiccator}{\pic (device) {lab/stoppered-desiccator};}\hfill
+\sample{空气冷凝管}{air-condenser}{\pic (device) {lab/air-condenser};}\hfill
+\sample{竖式直形冷凝管}{liebig-upright}{\pic (device) {lab/liebig-upright};}\par
+\sample{竖式球形冷凝管}{allihn-upright}{\pic (device) {lab/allihn-upright};}\hfill
+\sample{蛇形冷凝管}{graham-condenser}{\pic (device) {lab/graham-condenser};}\hfill
+\sample{多孔球泡}{perforated-gas-bulb}{\pic (device) {lab/perforated-gas-bulb};}\par
+\clearpage
+{\Large\bfseries\color{clay}容器与分离器皿}\par\vspace{2mm}
+\sample{广口试剂瓶线稿}{glass-jar-wide}{\pic (device) {lab/glass-jar-wide};}\hfill
+\sample{细口试剂瓶线稿}{glass-jar-narrow}{\pic (device) {lab/glass-jar-narrow};}\hfill
+\sample{具塞碘量瓶}{stoppered-iodine-flask}{\pic (device) {lab/stoppered-iodine-flask};}\par
+\sample{曲颈甑}{retort}{\pic (device) {lab/retort};}\hfill
+\sample{双颈烧瓶}{two-neck-flask}{\pic (device) {lab/two-neck-flask};}\hfill
+\sample{浅弧表面皿}{shallow-watch-glass}{\pic (device) {lab/shallow-watch-glass};}\par
+\sample{短颈玻璃漏斗线稿}{filter-funnel-profile}{\pic (device) {lab/filter-funnel-profile};}\hfill
+\sample{长颈漏斗线稿}{thistle-profile}{\pic (device) {lab/thistle-profile};}\hfill
+\sample{球形分液漏斗线稿}{bulb-funnel-round}{\pic (device) {lab/bulb-funnel-round};}\par
+\sample{梨形分液漏斗线稿}{bulb-funnel-pear}{\pic (device) {lab/bulb-funnel-pear};}\hfill
+\sample{双球环形安全漏斗}{safety-funnel-loops}{\pic (device) {lab/safety-funnel-loops};}\hfill
+\sample{侧管恒压滴液漏斗}{equalizing-funnel-sidearm}{\pic (device) {lab/equalizing-funnel-sidearm};}\par
+\clearpage
+{\Large\bfseries\color{clay}过滤、透析与加热}\par\vspace{2mm}
+\sample{保温漏斗}{hot-water-funnel}{\pic (device) {lab/hot-water-funnel};}\hfill
+\sample{环形玻璃搅拌棒}{loop-stirring-rod}{\pic (device) {lab/loop-stirring-rod};}\hfill
+\sample{泥三角瓷管架}{clay-triangle-sleeves}{\pic (device) {lab/clay-triangle-sleeves};}\par
+\sample{无网三脚架}{tripod-bare}{\pic (device) {lab/tripod-bare};}\hfill
+\sample{漏斗过滤与烧杯承接}{gravity-filtration-profile}{\pic (device) {lab/gravity-filtration-profile};}\hfill
+\sample{铁架台蒸发装置}{evaporation-profile}{\pic (device) {lab/evaporation-profile};}\par
+\sample{悬挂透析袋}{dialysis-bag}{\pic (device) {lab/dialysis-bag};}\hfill
+\clearpage
+{\Large\bfseries\color{clay}气体发生、收集与防倒吸}\par\vspace{2mm}
+\sample{双孔塞锥形瓶气体发生器}{gas-generator-thistle}{\pic (device) {lab/gas-generator-thistle};}\hfill
+\sample{安全漏斗气体发生器}{safety-funnel-generator}{\pic (device) {lab/safety-funnel-generator};}\hfill
+\sample{倒扣漏斗防倒吸}{suction-guard-inverted}{\pic (device) {lab/suction-guard-inverted};}\par
+\sample{空瓶防倒吸}{suction-guard-empty}{\pic (device) {lab/suction-guard-empty};}\hfill
+\sample{气球收集尾气}{balloon-gas-collector}{\pic (device) {lab/balloon-gas-collector};}\hfill
+\sample{排液储气瓶与承接烧杯}{gas-displacement-pair}{\pic (device) {lab/gas-displacement-pair};}\par
+\sample{排液量气瓶与量筒}{gas-volumetric-displacement}{\pic (device) {lab/gas-volumetric-displacement};}\hfill
+\end{document}

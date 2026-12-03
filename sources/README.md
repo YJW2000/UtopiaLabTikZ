@@ -1,4 +1,4 @@
-﻿# 题源与仪器定位
+# 题源与仪器定位
 
 本目录索引 2017–2026 年中国大陆高中数学、物理、化学、生物高考试题与区域模拟考试。可按器材名称、试卷、PDF 页和题号查找原图。索引同时保留学校与考试机构发布的材料、出版社选编及题库转载；发布平台可从各卷的 `host` 与 `page_url` 查明。
 
@@ -61,3 +61,11 @@ python tools/corpus_coverage.py ../UtopiaLabTikZ-references
 - 北京区级质量检测可从年度专题追到原卷和参考答案。[2022 年各区高三一模](https://www.gaokzx.com/c/202202/58924.html)
 - 全国各地卷的公开汇集可按发布者提供的 SHA-256 与实际下载文件逐一比对。[题源汇集项目](https://github.com/qingshuo/China-Gaokao-Papers-Collection)
 - 教育行业标准可核对高中所配电表量程、多用电表及电路实验装备。[福州市教育局刊载的教育行业标准](https://jyj.fuzhou.gov.cn/zfxxgkzl/gkml/gzdt/202507/P020250721636776433218.pdf#page=119)
+
+## 物理和化学原卷与复习图样
+
+13 幅物理原题图与 7 幅化学原题图均记录原卷、题号、裁框、局部核对和缩印情况。逐图检索可用 `python tools/catalog.py --subject physics --figures` 或 `--subject chemistry --figures`。从试卷印图提取的轮廓分数与严格验收结果分别记录。本轮通过严格验收的是北京东城 2022 年一模第 8 题 A、B 两图。[物理原卷记录](physics-instrument-review.json) · [化学原卷记录](chemistry-instrument-review.json)
+
+用户提供的两页物理复习材料、单独的多用电表图片及五张化学复习资料按上传图的散列和像素坐标定位。这些资料里的仪器名称可与原卷同名，器口、液面、刻度和端子仍须按所录题图逐项核对。化学选型亦可参照青岛高中化学考前资料第 1–3 页中的仪器和装置分类。[物理图样记录](physics-reference-profiles.json) · [化学图样记录](chemistry-reference-profiles.json) · [青岛高中化学考前阅读材料](https://whty-msmx-public-source-1256736654-cdn.huijiaoyun.com/421126/uploads/studio/ue/2024/06/04/665f1afa13391/1717508858_0787_88828.pdf#page=1)
+
+358 幅物理和化学图按 300 和 150 dpi 渲染。记录列出紧凑排版和放大复查的印宽、小字字号与细线保留率；描边字须对照渲染件目检。[逐幅缩印结果](instrument-print-review.json)
